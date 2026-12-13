@@ -28,7 +28,7 @@ for e in ents:
     f = f"data/cards/{e['dex']:04d}.json"
     if not os.path.exists(f): per[e['id']] = []; continue
     lst = json.load(open(f, encoding='utf-8'))
-    arts = [c for c in relevant(e, lst) if c['rc'] in FA and c['sid'] not in SKIP_SETS]
+    arts = [c for c in relevant(e, lst) if c['rc'] in FA and c['sid'] not in SKIP_SETS and 'VMAX' not in c['n']]   # no VMAX cards
     per[e['id']] = [c['src'] + ':' + c['id'] for c in arts]
     for c in arts: cards[c['src'] + ':' + c['id']] = c
 

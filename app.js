@@ -34,7 +34,7 @@
   // full arts: the only cards that count towards completing the Pokédex
   const FA_RC = new Set(['AR', 'SAR', 'MUR', 'MA', 'CHR', 'CSR', 'SSR', 'SEC']);   // no SR / UR
   const SKIP_SETS = new Set(['sv3pt5', 'SV2a']);   // 151 (INT and JP) left out of the full arts by choice
-  const isFA = c => FA_RC.has(c.rc) && !SKIP_SETS.has(c.sid);
+  const isFA = c => FA_RC.has(c.rc) && !SKIP_SETS.has(c.sid) && !/VMAX/.test(c.n);   // and no VMAX cards
   const RC_LABEL = { Common: 'Comune', Uncommon: 'Non comune', Rare: 'Rara', RR: 'Doppia rara', RRR: 'Tripla rara', AR: 'Art rare', SAR: 'Special art rare',
     SR: 'Super rara', UR: 'Secret / Hyper rare', MUR: 'Mega hyper rare', MA: 'Mega attack rare', CHR: 'Character rare', CSR: 'Character super rare',
     S: 'Shiny', SSR: 'Shiny super rare', ACE: 'ACE SPEC', K: 'Radiante', PR: 'Promo', CC: 'Classic collection', AMZ: 'Amazing rare', SEC: 'Secret (numero oltre il totale del set)' };
