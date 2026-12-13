@@ -130,7 +130,7 @@
     $('#setList').innerHTML = SETS.map(x => `<option value="${esc(x.name)}">${esc(x.year)}</option>`).join('');
     initGithubFields();
     renderAll();
-    loadArt().then(renderTabs);   // the Mancanti tab counts only Pokémon that have a full art to buy
+    loadArt().then(() => { renderTotals(); renderTabs(); });   // the Mancanti tab counts only Pokémon that have a full art to buy
   }
   function persist() {
     col.updated = new Date().toISOString(); dirty = true;
@@ -145,7 +145,7 @@
     $('#totals').innerHTML = `
       <div><dt>Pokédex</dt><dd>${main.filter(e => isOwned(e.id)).length}<small>/ ${main.length}</small></dd></div>
       <div><dt>Carte</dt><dd>${all.length}</dd></div>
-      <div><dt>Mancanti</dt><dd>${ENTRIES.filter(e => !isOwned(e.id)).length}</dd></div>
+      <div><dt>Mancanti</dt><dd>${ENTRIES.filter(wanted).length}</dd></div>
       <div><dt>Valore</dt><dd>${eur(all.reduce((s, x) => s + cardValue(x), 0))}</dd></div>`;
   }
   function renderTabs() {
