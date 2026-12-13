@@ -33,6 +33,8 @@
   const ART_RC = new Set(['AR', 'SAR', 'CHR', 'CSR', 'MA']);
   // full arts: the only cards that count towards completing the Pokédex
   const FA_RC = new Set(['AR', 'SAR', 'MUR', 'MA', 'CHR', 'CSR', 'SSR', 'SEC']);   // no SR / UR
+  const SKIP_SETS = new Set(['sv3pt5', 'SV2a']);   // 151 (INT and JP) left out of the full arts by choice
+  const isFA = c => FA_RC.has(c.rc) && !SKIP_SETS.has(c.sid);
   const RC_LABEL = { Common: 'Comune', Uncommon: 'Non comune', Rare: 'Rara', RR: 'Doppia rara', RRR: 'Tripla rara', AR: 'Art rare', SAR: 'Special art rare',
     SR: 'Super rara', UR: 'Secret / Hyper rare', MUR: 'Mega hyper rare', MA: 'Mega attack rare', CHR: 'Character rare', CSR: 'Character super rare',
     S: 'Shiny', SSR: 'Shiny super rare', ACE: 'ACE SPEC', K: 'Radiante', PR: 'Promo', CC: 'Classic collection', AMZ: 'Amazing rare', SEC: 'Secret (numero oltre il totale del set)' };
@@ -779,7 +781,7 @@
   function filteredCatalog() {
     const f = $('#catFilter').value.trim().toLowerCase(), rf = (RFILTERS.find(r => r[0] === ui.rf) || RFILTERS[0])[2];
     const any = ui.tap === 'doppia' || photoMode;
-    return catalog.filter(c => (ui.src === 'all' || c.src === ui.src) && (any ? ui.rf === 'all' || rf(c.rc) : FA_RC.has(c.rc) && rf(c.rc)) &&
+    return catalog.filter(c => (ui.src === 'all' || c.src === ui.src) && (any ? ui.rf === 'all' || rf(c.rc) : isFA(c) && rf(c.rc)) &&
       (!f || `${c.set} ${c.setJa || ''} ${c.sid} ${c.no} ${c.r} ${c.n}`.toLowerCase().includes(f)));
   }
   function renderCatalog() {
@@ -788,7 +790,7 @@
     $('#rarityFilter').value = ui.rf;
     const list = filteredCatalog(), ownedC = new Set(mine(current.id).map(x => x.cid).filter(Boolean)), targC = new Set(targets().map(t => t.cid));
     document.querySelectorAll('#tapSeg button').forEach(b => b.setAttribute('aria-checked', b.dataset.tap === ui.tap));
-    const fa = catalog.filter(c => FA_RC.has(c.rc)), nInt = fa.filter(c => c.src === 'int').length, nJp = fa.length - nInt;
+    const fa = catalog.filter(c => isFA(c)), nInt = fa.filter(c => c.src === 'int').length, nJp = fa.length - nInt;
     const ps = fa.map(c => priceCache[c.src + ':' + c.id]?.p).filter(p => p != null), any = ui.tap === 'doppia' || photoMode;
     $('#catNote').textContent = any ? `${list.length} carte (tutte le rarità), dalla più vecchia alla più nuova.` : fa.length
       ? `${fa.length} full art (${nInt} internazionali, ${nJp} giapponesi)${ps.length ? ` · da ${eur(Math.min(...ps))} a ${eur(Math.max(...ps))}` : ''}${list.length < fa.length ? ` · ${list.length} con questo filtro` : ''}. Tocca quella che hai comprato per aggiungerla.`
@@ -878,7 +880,7 @@
     const lang = c.src === 'jp' ? ui.langJp : ui.langInt;
     const x = { uid: uid(), cid, src: c.src, tdx: c.tdx, set: c.set + (c.src === 'jp' && !/\(/.test(c.set) ? ` (${c.sid})` : ''), sid: c.sid,
       number: c.no + (c.tot ? '/' + c.tot : ''), rarity: c.r, rc: c.rc, lang, year: (c.date || '').slice(0, 4), img: c.img || null,
-      art: FA_RC.has(c.rc), price: priceCache[cid]?.p ?? null, priceAt: priceCache[cid] ? priceCache[cid].t : null };
+      art: isFA(c), price: priceCache[cid]?.p ?? null, priceAt: priceCache[cid] ? priceCache[cid].t : null };
     addCard(x);
     toast(`✓ Aggiunta a “Le mie carte”: ${c.set} ${c.no} · ${lang}`);
     const tile = document.querySelector(`.cand[data-cid="${CSS.escape(cid)}"]`);

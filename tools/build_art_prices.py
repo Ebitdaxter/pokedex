@@ -5,6 +5,7 @@ OFFLINE=1 skips the price download and reuses the prices already saved."""
 import json, os, re, glob, time, datetime, urllib.request, urllib.parse, urllib.error, concurrent.futures
 
 FA = {'AR', 'SAR', 'MUR', 'MA', 'CHR', 'CSR', 'SSR', 'SEC'}   # SR and UR excluded by choice
+SKIP_SETS = {'sv3pt5', 'SV2a'}   # 151 (international and Japanese) excluded by choice
 ents = json.load(open('data/pokedex.json', encoding='utf-8'))
 try: old = json.load(open('data/artprices.json', encoding='utf-8')).get('p', {})
 except Exception: old = {}
@@ -27,7 +28,7 @@ for e in ents:
     f = f"data/cards/{e['dex']:04d}.json"
     if not os.path.exists(f): per[e['id']] = []; continue
     lst = json.load(open(f, encoding='utf-8'))
-    arts = [c for c in relevant(e, lst) if c['rc'] in FA]
+    arts = [c for c in relevant(e, lst) if c['rc'] in FA and c['sid'] not in SKIP_SETS]
     per[e['id']] = [c['src'] + ':' + c['id'] for c in arts]
     for c in arts: cards[c['src'] + ':' + c['id']] = c
 
