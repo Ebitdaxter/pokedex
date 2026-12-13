@@ -130,6 +130,7 @@
     $('#setList').innerHTML = SETS.map(x => `<option value="${esc(x.name)}">${esc(x.year)}</option>`).join('');
     initGithubFields();
     renderAll();
+    loadArt().then(renderTabs);   // the Mancanti tab counts only Pokémon that have a full art to buy
   }
   function persist() {
     col.updated = new Date().toISOString(); dirty = true;
@@ -163,7 +164,7 @@
         return `<button class="tab" role="tab" data-group="pocket" aria-selected="${ui.group === 'pocket'}"><b>Pokédex Pocket</b><span>${n ? n + ' Pokémon' : 'TCG Pocket'}</span><i class="meter"><i style="width:${Math.round(n / 1025 * 100)}%"></i></i></button>`;
       }
       if (g.id === 'missing') {
-        const miss = ENTRIES.filter(e => !isOwned(e.id)).length, pct = Math.round((ENTRIES.length - miss) / (ENTRIES.length || 1) * 100);
+        const miss = ENTRIES.filter(wanted).length, pct = Math.round(ENTRIES.filter(e => isOwned(e.id)).length / (ENTRIES.filter(e => isOwned(e.id)).length + miss || 1) * 100);
         return `<button class="tab tab-target" role="tab" data-group="missing" aria-selected="${ui.group === 'missing'}">
           <b>Mancanti</b><span>${miss} da trovare</span><i class="meter"><i style="width:${pct}%"></i></i></button>`;
       }
@@ -298,26 +299,27 @@
     for (const [cid, v] of Object.entries(ARTP)) if (!priceCache[cid] || priceCache[cid].t < t) priceCache[cid] = { p: v, t };
   }));
   const eur0 = n => n == null ? '' : n.toLocaleString('it-IT', { style: 'currency', currency: 'EUR', maximumFractionDigits: n < 10 ? 2 : 0 });
+  // a Pokémon is "mancante" only if you have no full art of it AND at least one exists to buy (Floette, Florges… are left out)
+  const wanted = e => !isOwned(e.id) && (!ARTIDX || (ARTIDX[e.id]?.[0] || 0) > 0);
   function missingList() {
     const q = (ui.q || '').toLowerCase().replace(/^#0*/, '');
-    return ENTRIES.filter(e => !isOwned(e.id) && (missGen === 'all' || e.group === missGen) && (!q || e.name.toLowerCase().includes(q) || String(e.dex) === q));
+    return ENTRIES.filter(e => wanted(e) && (missGen === 'all' || e.group === missGen) && (!q || e.name.toLowerCase().includes(q) || String(e.dex) === q));
   }
   const loadScript = src => new Promise((ok, ko) => { const s = document.createElement('script'); s.src = src; s.onload = ok; s.onerror = ko; document.head.appendChild(s); });
   // PDF of the Mancanti on screen (section + search): each Pokémon with a box to tick, then its full arts, cheapest first
   async function exportMissing() {
     toast('Preparo il PDF…');
     try {
-      const [list] = await Promise.all([fetch('data/artlist.json').then(r => r.json()), window.jspdf ? 0 : loadScript('lib/jspdf.umd.min.js')]);
+      const [list] = await Promise.all([fetch('data/artlist.json').then(r => r.json()), window.jspdf ? 0 : loadScript('lib/jspdf.umd.min.js'), loadArt()]);
       const ents = missingList(), doc = new window.jspdf.jsPDF({ unit: 'mm', format: 'a4' });
       const W = 210, H = 297, M = 12, GAP = 8, CW = (W - 2 * M - GAP) / 2, TOP = M + 4, BOT = H - M - 4, HL = 5.4, CL = 4.3;
       const clean = t => String(t).replace(/♀/g, ' F').replace(/♂/g, ' M').replace(/[^\x20-\x7E\u00A0-\u00FF€–·]/g, '');
       const euro = n => n == null ? '' : n.toLocaleString('it-IT', { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + ' €';
       const num = (no, tot) => { if (!tot) return no; const t = String(tot); return /^\d+$/.test(no) ? `${no}/${t.padStart(no.length, '0')}` : `${no}/${t}`; };
       const sec = { all: 'Tutti', mega: 'Mega', regional: 'Regionali' }[missGen] || `Gen ${['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX'][+missGen.slice(1) - 1]}`;
-      const withArt = ents.filter(e => list[e.id]).length;
       doc.setFont('helvetica', 'bold'); doc.setFontSize(16); doc.text("Gotta Catch 'em All · Pokémon mancanti", M, M + 4);
       doc.setFont('helvetica', 'normal'); doc.setFontSize(9); doc.setTextColor(110);
-      doc.text(clean(`${sec}${ui.q ? ` · ricerca “${ui.q}”` : ''} · ${ents.length} Pokémon, ${withArt} con almeno una full art · prezzi indicativi Cardmarket · ${new Date().toLocaleDateString('it-IT')}`), M, M + 10);
+      doc.text(clean(`${sec}${ui.q ? ` · ricerca “${ui.q}”` : ''} · ${ents.length} Pokémon · prezzi indicativi Cardmarket · ${new Date().toLocaleDateString('it-IT')}`), M, M + 10);
       let col = 0, y = M + 18, page = 1;
       const next = () => { if (col === 0) { col = 1; y = page === 1 ? M + 18 : TOP; } else { doc.addPage(); page++; col = 0; y = TOP; } };
       for (const e of ents) {
@@ -355,9 +357,9 @@
       await loadArt(); if (ui.group !== 'missing') return;
     }
     const q = (ui.q || '').toLowerCase().replace(/^#0*/, '');
-    const miss = ENTRIES.filter(e => !isOwned(e.id));
+    const miss = ENTRIES.filter(wanted);
     const groups = [['all', 'Tutti'], ...[1, 2, 3, 4, 5, 6, 7, 8, 9].map(g => ['g' + g, ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX'][g - 1]]), ['mega', 'Mega'], ['regional', 'Regionali']];
-    $('#sectionHead').innerHTML = `<div class="mhead"><h2>Pokémon mancanti</h2><button type="button" class="btn quiet" id="missPdf">⤓ Esporta PDF</button></div><p>${miss.length} Pokémon senza una full art · tocca un Pokémon per vedere le full art e segnare quella che compri</p>
+    $('#sectionHead').innerHTML = `<div class="mhead"><h2>Pokémon mancanti</h2><button type="button" class="btn quiet" id="missPdf">⤓ Esporta PDF</button></div><p>${miss.length} Pokémon di cui esiste una full art che non hai · tocca un Pokémon per vedere le full art e segnare quella che compri</p>
       <div class="seg small" role="radiogroup" aria-label="Sezione" id="missGen">${groups.map(([k, l]) => `<button role="radio" data-mg="${k}" aria-checked="${missGen === k}">${l} <small>${k === 'all' ? miss.length : miss.filter(e => e.group === k).length}</small></button>`).join('')}</div>`;
     const list = missingList();
     if (!list.length) { $('#content').innerHTML = `<p class="empty">${q ? `Nessun Pokémon mancante per “${esc(ui.q)}”.` : 'Nessun Pokémon mancante qui: sezione completa!'}</p>`; return; }
