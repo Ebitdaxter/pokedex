@@ -70,4 +70,8 @@ for eid, l in per.items():
     ps = [prices[k] for k in l if prices.get(k)]
     idx[eid] = [len(l), min(ps) if ps else None, max(ps) if ps else None]
 json.dump(idx, open('data/artindex.json', 'w'), separators=(',', ':'))
+# full list per entry for the PDF export of the Mancanti: [src, set, number, total, rarity, price], cheapest first
+lst = {eid: sorted([[cards[k]['src'], cards[k]['set'], cards[k]['no'], cards[k].get('tot'), cards[k]['rc'], prices.get(k)] for k in l],
+                   key=lambda r: (r[5] is None, r[5] or 0)) for eid, l in per.items() if l}
+json.dump(lst, open('data/artlist.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 print('full arts:', len(cards), 'cards for', sum(1 for v in idx.values() if v[0]), 'of', len(idx), 'entries;', sum(1 for v in prices.values() if v), 'with a price')

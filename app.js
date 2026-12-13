@@ -296,6 +296,57 @@
     for (const [cid, v] of Object.entries(ARTP)) if (!priceCache[cid] || priceCache[cid].t < t) priceCache[cid] = { p: v, t };
   }));
   const eur0 = n => n == null ? '' : n.toLocaleString('it-IT', { style: 'currency', currency: 'EUR', maximumFractionDigits: n < 10 ? 2 : 0 });
+  function missingList() {
+    const q = (ui.q || '').toLowerCase().replace(/^#0*/, '');
+    return ENTRIES.filter(e => !isOwned(e.id) && (missGen === 'all' || e.group === missGen) && (!q || e.name.toLowerCase().includes(q) || String(e.dex) === q));
+  }
+  const loadScript = src => new Promise((ok, ko) => { const s = document.createElement('script'); s.src = src; s.onload = ok; s.onerror = ko; document.head.appendChild(s); });
+  // PDF of the Mancanti on screen (section + search): each Pokémon with a box to tick, then its full arts, cheapest first
+  async function exportMissing() {
+    toast('Preparo il PDF…');
+    try {
+      const [list] = await Promise.all([fetch('data/artlist.json').then(r => r.json()), window.jspdf ? 0 : loadScript('lib/jspdf.umd.min.js')]);
+      const ents = missingList(), doc = new window.jspdf.jsPDF({ unit: 'mm', format: 'a4' });
+      const W = 210, H = 297, M = 12, GAP = 8, CW = (W - 2 * M - GAP) / 2, TOP = M + 4, BOT = H - M - 4, HL = 5.4, CL = 4.3;
+      const clean = t => String(t).replace(/♀/g, ' F').replace(/♂/g, ' M').replace(/[^\x20-\x7E\u00A0-\u00FF€–·]/g, '');
+      const euro = n => n == null ? '' : n.toLocaleString('it-IT', { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + ' €';
+      const num = (no, tot) => { if (!tot) return no; const t = String(tot); return /^\d+$/.test(no) ? `${no}/${t.padStart(no.length, '0')}` : `${no}/${t}`; };
+      const sec = { all: 'Tutti', mega: 'Mega', regional: 'Regionali' }[missGen] || `Gen ${['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX'][+missGen.slice(1) - 1]}`;
+      const withArt = ents.filter(e => list[e.id]).length;
+      doc.setFont('helvetica', 'bold'); doc.setFontSize(16); doc.text("Gotta Catch 'em All · Pokémon mancanti", M, M + 4);
+      doc.setFont('helvetica', 'normal'); doc.setFontSize(9); doc.setTextColor(110);
+      doc.text(clean(`${sec}${ui.q ? ` · ricerca “${ui.q}”` : ''} · ${ents.length} Pokémon, ${withArt} con almeno una full art · prezzi indicativi Cardmarket · ${new Date().toLocaleDateString('it-IT')}`), M, M + 10);
+      let col = 0, y = M + 18, page = 1;
+      const next = () => { if (col === 0) { col = 1; y = page === 1 ? M + 18 : TOP; } else { doc.addPage(); page++; col = 0; y = TOP; } };
+      for (const e of ents) {
+        const cards = list[e.id] || [], x = M + col * (CW + GAP);
+        const need = HL + Math.min(cards.length, 3) * CL + 2;   // keep the name with at least its first cards
+        if (y + need > BOT) next();
+        let X = M + col * (CW + GAP);
+        const nm = e.group === 'regional' ? `${e.name} di ${e.region}` : e.name, no = e.group.startsWith('g') ? dexStr(e.dex) : e.group === 'mega' ? '' : '';
+        doc.setDrawColor(60); doc.setLineWidth(0.3); doc.rect(X, y - 3, 3.4, 3.4);
+        doc.setTextColor(20); doc.setFont('helvetica', 'bold'); doc.setFontSize(9.5); doc.text(clean(`${no} ${nm}`.trim()), X + 5.2, y);
+        const ps = cards.map(c => c[5]).filter(p => p != null);
+        doc.setFont('helvetica', 'normal'); doc.setFontSize(7.5); doc.setTextColor(120);
+        doc.text(cards.length ? `${cards.length} full art${ps.length ? ` · ${euro(Math.min(...ps))} – ${euro(Math.max(...ps))}` : ''}` : 'nessuna full art', X + CW, y, { align: 'right' });
+        y += HL;
+        for (const c of cards) {
+          if (y + CL > BOT) { next(); X = M + col * (CW + GAP); }
+          doc.setFontSize(8); doc.setTextColor(40);
+          doc.text(clean(`[${c[0] === 'jp' ? 'JP' : 'INT'}] ${c[1]} ${num(c[2], c[3])}`), X + 5.2, y, { maxWidth: CW - 24 });
+          doc.setTextColor(150); doc.setFontSize(6.5); doc.text(c[4], X + CW - 17, y, { align: 'right' });
+          doc.setTextColor(20); doc.setFontSize(8); doc.text(c[5] != null ? euro(c[5]) : '—', X + CW, y, { align: 'right' });
+          y += CL;
+        }
+        y += 2;
+      }
+      const n = doc.getNumberOfPages();
+      for (let i = 1; i <= n; i++) { doc.setPage(i); doc.setFontSize(7); doc.setTextColor(150); doc.text(`${i} / ${n}`, W - M, H - 6, { align: 'right' }); }
+      const name = `pokemon-mancanti-${new Date().toISOString().slice(0, 10)}.pdf`, file = new File([doc.output('blob')], name, { type: 'application/pdf' });
+      if (matchMedia('(pointer: coarse)').matches && navigator.canShare?.({ files: [file] })) await navigator.share({ files: [file], title: 'Pokémon mancanti' }).catch(() => {});
+      else doc.save(name);
+    } catch (err) { console.error(err); toast('Non sono riuscito a creare il PDF'); }
+  }
   async function renderMissing() {
     if (!ARTIDX) {
       $('#sectionHead').innerHTML = '<h2>Pokémon mancanti</h2><p>Carico le full art…</p>'; $('#content').innerHTML = '';
@@ -304,9 +355,9 @@
     const q = (ui.q || '').toLowerCase().replace(/^#0*/, '');
     const miss = ENTRIES.filter(e => !isOwned(e.id));
     const groups = [['all', 'Tutti'], ...[1, 2, 3, 4, 5, 6, 7, 8, 9].map(g => ['g' + g, ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX'][g - 1]]), ['mega', 'Mega'], ['regional', 'Regionali']];
-    $('#sectionHead').innerHTML = `<h2>Pokémon mancanti</h2><p>${miss.length} Pokémon senza una full art · tocca un Pokémon per vedere le full art e segnare quella che compri</p>
+    $('#sectionHead').innerHTML = `<div class="mhead"><h2>Pokémon mancanti</h2><button type="button" class="btn quiet" id="missPdf">⤓ Esporta PDF</button></div><p>${miss.length} Pokémon senza una full art · tocca un Pokémon per vedere le full art e segnare quella che compri</p>
       <div class="seg small" role="radiogroup" aria-label="Sezione" id="missGen">${groups.map(([k, l]) => `<button role="radio" data-mg="${k}" aria-checked="${missGen === k}">${l} <small>${k === 'all' ? miss.length : miss.filter(e => e.group === k).length}</small></button>`).join('')}</div>`;
-    const list = miss.filter(e => (missGen === 'all' || e.group === missGen) && (!q || e.name.toLowerCase().includes(q) || String(e.dex) === q));
+    const list = missingList();
     if (!list.length) { $('#content').innerHTML = `<p class="empty">${q ? `Nessun Pokémon mancante per “${esc(ui.q)}”.` : 'Nessun Pokémon mancante qui: sezione completa!'}</p>`; return; }
     $('#content').innerHTML = `<ul class="mlist">${list.map(e => {
       const [n, lo, hi] = ARTIDX[e.id] || [0, null, null];
@@ -1021,6 +1072,7 @@
   $('#sectionHead').addEventListener('click', ev => {
     const tb = ev.target.closest('#tSeg button'); if (tb) { tFilter = tb.dataset.t; renderTargets(); }
     const mg = ev.target.closest('#missGen button'); if (mg) { missGen = mg.dataset.mg; renderMissing(); }
+    if (ev.target.closest('#missPdf')) exportMissing();
   });
   $('#viewSeg').addEventListener('click', ev => { const b = ev.target.closest('button'); if (!b) return; ui.view = b.dataset.view; syncControls(); renderContent(); });
   let qT; $('#search').addEventListener('input', ev => {
