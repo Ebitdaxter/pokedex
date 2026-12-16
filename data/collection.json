@@ -1,7 +1,7 @@
 {
  "version": 2,
  "updated": "2026-11-20T04:55:24.222Z",
- "pricesUpdated": "2026-12-13T08:13:19Z",
+ "pricesUpdated": "2026-12-16T00:27:19Z",
  "cards": {
   "n0002": {
    "cover": "828422d2",
@@ -19,8 +19,8 @@
      "sid": "M1L",
      "img": "https://images.pokemontcg.io/me1/134_hires.png",
      "year": "2025",
-     "price": 3.41,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 2.91,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -40,8 +40,8 @@
      "sid": "SV3",
      "img": "https://assets.tcgdex.net/ja/SV/SV3/118/high.webp",
      "year": "2023",
-     "price": 3.01,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 2.75,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -61,8 +61,8 @@
      "sid": "M3",
      "img": "https://images.scrydex.com/pokemon/me3-99/large",
      "year": "2026",
-     "price": 1.66,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 1.31,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -82,8 +82,8 @@
      "sid": "M1L",
      "img": "https://images.pokemontcg.io/me1/151_hires.png",
      "year": "2025",
-     "price": 1.86,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 1.84,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -103,8 +103,8 @@
      "sid": "SV5K",
      "img": "https://assets.tcgdex.net/ja/SV/SV5K/079/high.webp",
      "year": "2024",
-     "price": 4.3,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 4.15,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -123,8 +123,8 @@
      "src": "jp",
      "sid": "M6a",
      "year": "2026",
-     "price": 0.88,
-     "priceAt": "2026-12-13T08:13:19Z",
+     "price": 0.86,
+     "priceAt": "2026-12-16T00:27:19Z",
      "img": "https://storage.googleapis.com/images.pricecharting.com/qsjm4ne3trqvku4h/1600.jpg"
     }
    ]
@@ -145,8 +145,8 @@
      "sid": "M3",
      "img": "https://images.scrydex.com/pokemon/me3-94/large",
      "year": "2026",
-     "price": 7.37,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 7.15,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -167,8 +167,8 @@
      "img": "https://images.pokemontcg.io/me1/138_hires.png",
      "year": "2025",
      "tdx": "me01-138",
-     "price": 14.25,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 14.92,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -189,8 +189,8 @@
      "img": "https://images.pokemontcg.io/sv3/199_hires.png",
      "year": "2023",
      "tdx": "sv03-199",
-     "price": 22.92,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 23.17,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -210,8 +210,8 @@
      "sid": "M2",
      "img": "https://images.pokemontcg.io/me2/105_hires.png",
      "year": "2025",
-     "price": 2.36,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 2.28,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -232,7 +232,7 @@
      "img": "https://assets.tcgdex.net/ja/S/S10a/072/high.webp",
      "year": "2022",
      "price": 4.6,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -252,8 +252,8 @@
      "sid": "M2a",
      "img": "https://images.scrydex.com/pokemon/me2pt5-239/large",
      "year": "2025",
-     "price": 1.51,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 1.48,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -274,8 +274,8 @@
      "img": "https://images.pokemontcg.io/me2/106_hires.png",
      "year": "2025",
      "tdx": "me02-106",
-     "price": 12.29,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 11.57,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -295,8 +295,8 @@
      "sid": "M2a",
      "img": "https://images.scrydex.com/pokemon/me2pt5-226/large",
      "year": "2025",
-     "price": 11.5,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 11.27,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -316,8 +316,8 @@
      "sid": "M1S",
      "img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M1S/M1S_71_R_JP_LG.png",
      "year": "2025",
-     "price": 4.61,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 4.31,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -337,8 +337,8 @@
      "sid": "SV8",
      "img": "https://assets.tcgdex.net/ja/SV/SV8/112/high.webp",
      "year": "2024",
-     "price": 7.23,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 5.28,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -358,8 +358,8 @@
      "sid": "SV1V",
      "img": "https://assets.tcgdex.net/ja/SV/SV1V/086/high.webp",
      "year": "2023",
-     "price": 14.67,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 13.73,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -379,8 +379,8 @@
      "sid": "M1L",
      "img": "https://images.pokemontcg.io/me1/135_hires.png",
      "year": "2025",
-     "price": 2.31,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 2.27,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -400,8 +400,8 @@
      "sid": "SV5M",
      "img": "https://assets.tcgdex.net/ja/SV/SV5M/082/high.webp",
      "year": "2024",
-     "price": 5.64,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 5.74,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -421,8 +421,8 @@
      "sid": "SV10",
      "img": "https://assets.tcgdex.net/ja/SV/SV10/110/high.webp",
      "year": "2025",
-     "price": 3.19,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 3.18,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -442,8 +442,8 @@
      "sid": "SV6a",
      "img": "https://assets.tcgdex.net/ja/SV/SV6a/067/high.webp",
      "year": "2024",
-     "price": 6.33,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 6.04,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -463,8 +463,8 @@
      "sid": "M5",
      "img": "https://images.scrydex.com/pokemon/me5-87/large",
      "year": "2026",
-     "price": 2.9,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 2.89,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -484,8 +484,8 @@
      "sid": "S11a",
      "img": "https://assets.tcgdex.net/ja/S/S11a/071/high.webp",
      "year": "2022",
-     "price": 3.85,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 3.73,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -505,8 +505,8 @@
      "sid": "M4",
      "img": "https://assets.tcgdex.net/ja/M/M4/094/high.webp",
      "year": "2026",
-     "price": 2.13,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 2.04,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -526,8 +526,8 @@
      "sid": "SV9a",
      "img": "https://assets.tcgdex.net/ja/SV/SV9a/072/high.webp",
      "year": "2025",
-     "price": 9.3,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 9.41,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -547,8 +547,8 @@
      "sid": "SV9",
      "img": "https://assets.tcgdex.net/ja/SV/SV9/102/high.webp",
      "year": "2025",
-     "price": 7.43,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 7.39,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -567,8 +567,8 @@
      "src": "jp",
      "sid": "M6a",
      "year": "2026",
-     "price": 1.25,
-     "priceAt": "2026-12-13T08:13:19Z",
+     "price": 1.17,
+     "priceAt": "2026-12-16T00:27:19Z",
      "img": "https://images.scrydex.com/pokemon/me55-133/large"
     }
    ]
@@ -590,8 +590,8 @@
      "img": "https://images.scrydex.com/pokemon/me55-157/large",
      "year": "2026",
      "tdx": "30th-157",
-     "price": 26.26,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 26.74,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -612,8 +612,8 @@
      "sid": "SV9a",
      "img": "https://assets.tcgdex.net/ja/SV/SV9a/070/high.webp",
      "year": "2025",
-     "price": 11.81,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 11.65,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -633,8 +633,8 @@
      "sid": "S9a",
      "img": "https://assets.tcgdex.net/ja/S/S9a/073/high.webp",
      "year": "2022",
-     "price": 2.93,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 3.08,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -654,8 +654,8 @@
      "sid": "SV7",
      "img": "https://assets.tcgdex.net/ja/SV/SV7/114/high.webp",
      "year": "2024",
-     "price": 2.03,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 1.9,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -675,8 +675,8 @@
      "sid": "SV7",
      "img": "https://assets.tcgdex.net/ja/SV/SV7/103/high.webp",
      "year": "2024",
-     "price": 2.32,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 2.45,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -698,8 +698,8 @@
      "img": "https://images.scrydex.com/pokemon/me4-93/large",
      "year": "2026",
      "tdx": "me04-093",
-     "price": 2.07,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 2.25,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -720,8 +720,8 @@
      "img": "https://images.pokemontcg.io/swsh12tg/TG03_hires.png",
      "year": "2022",
      "tdx": "swsh12tg-TG03",
-     "price": 4.79,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 4.43,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -741,8 +741,8 @@
      "sid": "M4",
      "img": "https://assets.tcgdex.net/ja/M/M4/088/high.webp",
      "year": "2026",
-     "price": 3.92,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 3.57,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -763,7 +763,7 @@
      "img": "https://assets.tcgdex.net/ja/SV/SV9a/064/high.webp",
      "year": "2025",
      "price": 0.49,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -783,8 +783,8 @@
      "sid": "M2a",
      "img": "https://images.scrydex.com/pokemon/me2pt5-233/large",
      "year": "2025",
-     "price": 1.59,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 1.46,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -805,8 +805,8 @@
      "img": "https://images.pokemontcg.io/me1/150_hires.png",
      "year": "2025",
      "tdx": "me01-150",
-     "price": 7.35,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 7.4,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -827,8 +827,8 @@
      "img": "https://images.pokemontcg.io/sv3/205_hires.png",
      "year": "2023",
      "tdx": "sv03-205",
-     "price": 8.93,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 9.05,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -849,8 +849,8 @@
      "img": "https://images.pokemontcg.io/me1/136_hires.png",
      "year": "2025",
      "tdx": "me01-136",
-     "price": 2.97,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 2.79,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -870,8 +870,8 @@
      "sid": "SV2D",
      "img": "https://assets.tcgdex.net/ja/SV/SV2D/072/high.webp",
      "year": "2023",
-     "price": 3.91,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 3.83,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -892,8 +892,8 @@
      "sid": "M2a",
      "img": "https://images.scrydex.com/pokemon/me2pt5-222/large",
      "year": "2025",
-     "price": 1.11,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 1.09,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -914,8 +914,8 @@
      "img": "https://images.pokemontcg.io/sv9/165_hires.png",
      "year": "2025",
      "tdx": "sv09-165",
-     "price": 2.54,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 2.56,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -936,7 +936,7 @@
      "img": "https://assets.tcgdex.net/ja/S/S8b/191/high.webp",
      "year": "2021",
      "price": 4.3,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -956,8 +956,8 @@
      "sid": "M1S",
      "img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M1S/M1S_74_R_JP_LG.png",
      "year": "2025",
-     "price": 2.14,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 2.11,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -978,8 +978,8 @@
      "img": "https://images.pokemontcg.io/sv8/209_hires.png",
      "year": "2024",
      "tdx": "sv08-209",
-     "price": 9.4,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 9.71,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -999,8 +999,8 @@
      "sid": "SV3",
      "img": "https://assets.tcgdex.net/ja/SV/SV3/115/high.webp",
      "year": "2023",
-     "price": 2.22,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 2.05,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -1021,8 +1021,8 @@
      "sid": "SV10",
      "img": "https://assets.tcgdex.net/ja/SV/SV10/100/high.webp",
      "year": "2025",
-     "price": 4.42,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 3.99,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -1043,8 +1043,8 @@
      "img": "https://images.pokemontcg.io/swsh12tg/TG10_hires.png",
      "year": "2022",
      "tdx": "swsh12tg-TG10",
-     "price": 3.58,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 3.53,
+     "priceAt": "2026-12-16T00:27:19Z"
     },
     {
      "uid": "iuk0pj8w",
@@ -1061,8 +1061,8 @@
      "sid": "swsh12tg",
      "tdx": "swsh12tg-TG10",
      "img": "https://images.pokemontcg.io/swsh12tg/TG10_hires.png",
-     "price": 3.58,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 3.53,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -1083,8 +1083,8 @@
      "img": "https://images.scrydex.com/pokemon/me2pt5-240/large",
      "year": "2026",
      "tdx": "me02.5-240",
-     "price": 3.41,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 3.29,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -1104,8 +1104,8 @@
      "sid": "SV4K",
      "img": "https://assets.tcgdex.net/ja/SV/SV4K/068/high.webp",
      "year": "2023",
-     "price": 3.72,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 3.74,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -1125,8 +1125,8 @@
      "sid": "SV3",
      "img": "https://assets.tcgdex.net/ja/SV/SV3/114/high.webp",
      "year": "2023",
-     "price": 4.86,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 4.34,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -1146,8 +1146,8 @@
      "sid": "SV2D",
      "img": "https://assets.tcgdex.net/ja/SV/SV2D/079/high.webp",
      "year": "2023",
-     "price": 7.67,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 7.55,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -1168,8 +1168,8 @@
      "img": "https://images.pokemontcg.io/sv10/192_hires.png",
      "year": "2025",
      "tdx": "sv10-192",
-     "price": 8.4,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 8.01,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -1189,8 +1189,8 @@
      "sid": "M2a",
      "img": "https://images.scrydex.com/pokemon/me2pt5-219/large",
      "year": "2025",
-     "price": 1.39,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 1.34,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -1210,8 +1210,8 @@
      "sid": "M2a",
      "img": "https://images.scrydex.com/pokemon/me2pt5-220/large",
      "year": "2025",
-     "price": 0.9,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 0.89,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -1232,8 +1232,8 @@
      "img": "https://images.pokemontcg.io/me2/95_hires.png",
      "year": "2025",
      "tdx": "me02-095",
-     "price": 1.66,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 1.6,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -1253,8 +1253,8 @@
      "sid": "SV5M",
      "img": "https://assets.tcgdex.net/ja/SV/SV5M/072/high.webp",
      "year": "2024",
-     "price": 1.95,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 2.64,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -1274,8 +1274,8 @@
      "sid": "SV8",
      "img": "https://assets.tcgdex.net/ja/SV/SV8/117/high.webp",
      "year": "2024",
-     "price": 2.87,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 2.78,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -1296,8 +1296,8 @@
      "img": "https://images.pokemontcg.io/me1/137_hires.png",
      "year": "2025",
      "tdx": "me01-137",
-     "price": 2.73,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 2.85,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -1318,8 +1318,8 @@
      "img": "https://images.pokemontcg.io/me1/144_hires.png",
      "year": "2025",
      "tdx": "me01-144",
-     "price": 2.26,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 2.3,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -1339,8 +1339,8 @@
      "sid": "SV4K",
      "img": "https://assets.tcgdex.net/ja/SV/SV4K/078/high.webp",
      "year": "2023",
-     "price": 2.82,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 2.83,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -1359,8 +1359,8 @@
      "src": "jp",
      "sid": "M6",
      "year": "2026",
-     "price": 2.42,
-     "priceAt": "2026-12-13T08:13:19Z",
+     "price": 2.37,
+     "priceAt": "2026-12-16T00:27:19Z",
      "img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M6/M6_86_R_JP_LG.png"
     }
    ]
@@ -1381,8 +1381,8 @@
      "sid": "SV6",
      "img": "https://assets.tcgdex.net/ja/SV/SV6/111/high.webp",
      "year": "2024",
-     "price": 2.78,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 2.76,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -1402,8 +1402,8 @@
      "sid": "SV7",
      "img": "https://assets.tcgdex.net/ja/SV/SV7/111/high.webp",
      "year": "2024",
-     "price": 2.37,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 2.36,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -1423,8 +1423,8 @@
      "sid": "M2a",
      "img": "https://images.scrydex.com/pokemon/me2pt5-241/large",
      "year": "2025",
-     "price": 1.23,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 1.34,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -1444,8 +1444,8 @@
      "sid": "SV9a",
      "img": "https://assets.tcgdex.net/ja/SV/SV9a/073/high.webp",
      "year": "2025",
-     "price": 1.61,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 1.57,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -1465,8 +1465,8 @@
      "sid": "M5",
      "img": "https://images.scrydex.com/pokemon/me5-89/large",
      "year": "2026",
-     "price": 1.39,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 1.43,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -1486,8 +1486,8 @@
      "sid": "SV7",
      "img": "https://assets.tcgdex.net/ja/SV/SV7/112/high.webp",
      "year": "2024",
-     "price": 3.23,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 3.22,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -1507,8 +1507,8 @@
      "sid": "SV9",
      "img": "https://assets.tcgdex.net/ja/SV/SV9/103/high.webp",
      "year": "2025",
-     "price": 3.41,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 3.38,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -1528,8 +1528,8 @@
      "sid": "M2a",
      "img": "https://images.scrydex.com/pokemon/me2pt5-223/large",
      "year": "2025",
-     "price": 2.0,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 1.96,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -1549,8 +1549,8 @@
      "sid": "SV5a",
      "img": "https://assets.tcgdex.net/ja/SV/SV5a/069/high.webp",
      "year": "2024",
-     "price": 1.9,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 1.99,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -1570,8 +1570,8 @@
      "year": "2024",
      "img": "https://assets.tcgdex.net/ja/SV/SV7a/071/high.webp",
      "art": true,
-     "price": 1.7,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 1.72,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -1591,8 +1591,8 @@
      "sid": "M2",
      "img": "https://images.pokemontcg.io/me2/101_hires.png",
      "year": "2025",
-     "price": 1.4,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 1.44,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -1612,8 +1612,8 @@
      "sid": "S12a",
      "img": "https://assets.tcgdex.net/ja/S/S12a/194/high.webp",
      "year": "2022",
-     "price": 3.18,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 2.91,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -1633,8 +1633,8 @@
      "sid": "S12a",
      "img": "https://assets.tcgdex.net/ja/S/S12a/184/high.webp",
      "year": "2022",
-     "price": 3.05,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 3.39,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -1655,7 +1655,7 @@
      "img": "https://assets.tcgdex.net/ja/S/S12a/189/high.webp",
      "year": "2022",
      "price": 2.5,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -1675,8 +1675,8 @@
      "sid": "M4",
      "img": "https://assets.tcgdex.net/ja/M/M4/090/high.webp",
      "year": "2026",
-     "price": 1.55,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 1.54,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -1696,8 +1696,8 @@
      "sid": "SV8",
      "img": "https://assets.tcgdex.net/ja/SV/SV8/110/high.webp",
      "year": "2024",
-     "price": 2.59,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 2.46,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -1718,8 +1718,8 @@
      "img": "https://images.pokemontcg.io/swsh12tg/TG02_hires.png",
      "year": "2022",
      "tdx": "swsh12tg-TG02",
-     "price": 7.63,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 8.0,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -1739,8 +1739,8 @@
      "sid": "SV7a",
      "img": "https://assets.tcgdex.net/ja/SV/SV7a/067/high.webp",
      "year": "2024",
-     "price": 2.19,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 2.24,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -1759,8 +1759,8 @@
      "src": "jp",
      "sid": "M6",
      "year": "2026",
-     "price": 4.84,
-     "priceAt": "2026-12-13T08:13:19Z",
+     "price": 4.79,
+     "priceAt": "2026-12-16T00:27:19Z",
      "img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M6/M6_88_R_JP_LG.png"
     }
    ]
@@ -1781,8 +1781,8 @@
      "sid": "SV6a",
      "img": "https://assets.tcgdex.net/ja/SV/SV6a/068/high.webp",
      "year": "2024",
-     "price": 7.46,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 7.3,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -1802,8 +1802,8 @@
      "sid": "SV6a",
      "img": "https://assets.tcgdex.net/ja/SV/SV6a/069/high.webp",
      "year": "2024",
-     "price": 5.32,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 5.17,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -1823,8 +1823,8 @@
      "sid": "SV1a",
      "img": "https://assets.tcgdex.net/ja/SV/SV1a/074/high.webp",
      "year": "2023",
-     "price": 2.39,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 2.36,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -1844,8 +1844,8 @@
      "sid": "SV6",
      "img": "https://assets.tcgdex.net/ja/SV/SV6/106/high.webp",
      "year": "2024",
-     "price": 1.9,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 1.96,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -1865,8 +1865,8 @@
      "sid": "S12a",
      "img": "https://assets.tcgdex.net/ja/S/S12a/191/high.webp",
      "year": "2022",
-     "price": 5.51,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 5.47,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -1886,8 +1886,8 @@
      "sid": "M2a",
      "img": "https://images.scrydex.com/pokemon/me2pt5-227/large",
      "year": "2025",
-     "price": 1.3,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 1.27,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -1907,8 +1907,8 @@
      "sid": "SV10",
      "img": "https://assets.tcgdex.net/ja/SV/SV10/102/high.webp",
      "year": "2025",
-     "price": 3.5,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 3.18,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -1928,8 +1928,8 @@
      "sid": "SV5K",
      "img": "https://assets.tcgdex.net/ja/SV/SV5K/077/high.webp",
      "year": "2024",
-     "price": 2.04,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 2.02,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -1948,8 +1948,8 @@
      "src": "jp",
      "sid": "M6a",
      "year": "2026",
-     "price": 4.69,
-     "priceAt": "2026-12-13T08:13:19Z",
+     "price": 4.53,
+     "priceAt": "2026-12-16T00:27:19Z",
      "img": "https://images.scrydex.com/pokemon/me55-156/large"
     }
    ]
@@ -1970,8 +1970,8 @@
      "sid": "M4",
      "img": "https://assets.tcgdex.net/ja/M/M4/092/high.webp",
      "year": "2026",
-     "price": 1.71,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 1.77,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -1990,8 +1990,8 @@
      "src": "jp",
      "sid": "M6",
      "year": "2026",
-     "price": 4.94,
-     "priceAt": "2026-12-13T08:13:19Z",
+     "price": 4.85,
+     "priceAt": "2026-12-16T00:27:19Z",
      "img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M6/M6_80_R_JP_LG.png"
     }
    ]
@@ -2011,8 +2011,8 @@
      "src": "jp",
      "sid": "M6",
      "year": "2026",
-     "price": 5.18,
-     "priceAt": "2026-12-13T08:13:19Z",
+     "price": 5.05,
+     "priceAt": "2026-12-16T00:27:19Z",
      "img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M6/M6_84_R_JP_LG.png"
     }
    ]
@@ -2047,8 +2047,8 @@
      "img": "https://images.scrydex.com/pokemon/me55-155/large",
      "year": "2026",
      "tdx": "30th-155",
-     "price": 26.68,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 27.02,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -2068,8 +2068,8 @@
      "sid": "S12a",
      "img": "https://assets.tcgdex.net/ja/S/S12a/185/high.webp",
      "year": "2022",
-     "price": 15.27,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 14.3,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -2089,8 +2089,8 @@
      "sid": "SV5a",
      "img": "https://assets.tcgdex.net/ja/SV/SV5a/070/high.webp",
      "year": "2024",
-     "price": 5.47,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 4.06,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -2110,8 +2110,8 @@
      "sid": "SV1S",
      "img": "https://assets.tcgdex.net/ja/SV/SV1S/090/high.webp",
      "year": "2023",
-     "price": 5.64,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 5.65,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -2131,8 +2131,8 @@
      "sid": "S12a",
      "img": "https://assets.tcgdex.net/ja/S/S12a/200/high.webp",
      "year": "2022",
-     "price": 2.79,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 2.71,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -2152,8 +2152,8 @@
      "sid": "M2a",
      "img": "https://images.scrydex.com/pokemon/me2pt5-221/large",
      "year": "2025",
-     "price": 1.57,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 1.47,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -2173,8 +2173,8 @@
      "sid": "M5",
      "img": "https://images.scrydex.com/pokemon/me5-93/large",
      "year": "2026",
-     "price": 1.52,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 1.54,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -2195,8 +2195,8 @@
      "img": "https://images.pokemontcg.io/me2/107_hires.png",
      "year": "2025",
      "tdx": "me02-107",
-     "price": 1.62,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 1.61,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -2216,7 +2216,7 @@
      "sid": "M6a",
      "year": "2026",
      "price": 0.97,
-     "priceAt": "2026-12-13T08:13:19Z",
+     "priceAt": "2026-12-16T00:27:19Z",
      "img": "https://images.scrydex.com/pokemon/me55-136/large"
     }
    ]
@@ -2237,8 +2237,8 @@
      "sid": "SV5K",
      "img": "https://assets.tcgdex.net/ja/SV/SV5K/074/high.webp",
      "year": "2024",
-     "price": 2.47,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 2.41,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -2258,8 +2258,8 @@
      "sid": "S8b",
      "img": "https://assets.tcgdex.net/ja/S/S8b/208/high.webp",
      "year": "2021",
-     "price": 4.42,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 3.84,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -2279,8 +2279,8 @@
      "sid": "SV5K",
      "img": "https://assets.tcgdex.net/ja/SV/SV5K/081/high.webp",
      "year": "2024",
-     "price": 2.94,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 2.95,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -2301,8 +2301,8 @@
      "sid": "M2a",
      "img": "https://images.scrydex.com/pokemon/me2pt5-244/large",
      "year": "2025",
-     "price": 2.32,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 2.22,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -2321,8 +2321,8 @@
      "src": "jp",
      "sid": "M1L",
      "year": "2025",
-     "price": 2.58,
-     "priceAt": "2026-12-13T08:13:19Z",
+     "price": 2.38,
+     "priceAt": "2026-12-16T00:27:19Z",
      "img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M1L/M1L_68_R_JP_LG.png"
     }
    ]
@@ -2343,8 +2343,8 @@
      "sid": "M3",
      "img": "https://images.scrydex.com/pokemon/me3-97/large",
      "year": "2026",
-     "price": 2.05,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 2.02,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -2364,8 +2364,8 @@
      "sid": "SV3a",
      "img": "https://assets.tcgdex.net/ja/SV/SV3a/064/high.webp",
      "year": "2023",
-     "price": 10.3,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 10.1,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -2386,7 +2386,7 @@
      "img": "https://assets.tcgdex.net/ja/S/S8b/185/high.webp",
      "year": "2021",
      "price": 6.57,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -2405,8 +2405,8 @@
      "src": "jp",
      "sid": "MC",
      "year": "2025",
-     "price": 13.11,
-     "priceAt": "2026-12-13T08:13:19Z",
+     "price": 12.23,
+     "priceAt": "2026-12-16T00:27:19Z",
      "img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/MC/MC_746_R_JP_LG.png"
     }
    ]
@@ -2427,8 +2427,8 @@
      "sid": "S12a",
      "img": "https://assets.tcgdex.net/ja/S/S12a/193/high.webp",
      "year": "2022",
-     "price": 1.99,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 1.71,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -2448,8 +2448,8 @@
      "sid": "S12a",
      "img": "https://assets.tcgdex.net/ja/S/S12a/180/high.webp",
      "year": "2022",
-     "price": 5.67,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 5.58,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -2469,8 +2469,8 @@
      "sid": "S12a",
      "img": "https://assets.tcgdex.net/ja/S/S12a/175/high.webp",
      "year": "2022",
-     "price": 6.6,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 6.42,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -2490,8 +2490,8 @@
      "sid": "M2a",
      "img": "https://images.scrydex.com/pokemon/me2pt5-235/large",
      "year": "2025",
-     "price": 1.74,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 1.73,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -2511,8 +2511,8 @@
      "sid": "SV4M",
      "img": "https://assets.tcgdex.net/ja/SV/SV4M/077/high.webp",
      "year": "2023",
-     "price": 4.35,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 4.29,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -2532,8 +2532,8 @@
      "sid": "SV6a",
      "img": "https://assets.tcgdex.net/ja/SV/SV6a/070/high.webp",
      "year": "2024",
-     "price": 4.43,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 4.56,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -2553,8 +2553,8 @@
      "sid": "SV6",
      "img": "https://assets.tcgdex.net/ja/SV/SV6/104/high.webp",
      "year": "2024",
-     "price": 2.82,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 2.72,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -2574,8 +2574,8 @@
      "sid": "SV9a",
      "img": "https://assets.tcgdex.net/ja/SV/SV9a/074/high.webp",
      "year": "2025",
-     "price": 1.49,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 1.46,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -2595,8 +2595,8 @@
      "sid": "S12a",
      "img": "https://assets.tcgdex.net/ja/S/S12a/178/high.webp",
      "year": "2022",
-     "price": 4.41,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 4.24,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -2616,8 +2616,8 @@
      "sid": "SV9a",
      "img": "https://assets.tcgdex.net/ja/SV/SV9a/066/high.webp",
      "year": "2025",
-     "price": 7.92,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 7.79,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -2637,7 +2637,7 @@
      "sid": "SV11B",
      "year": "2025",
      "price": 9.17,
-     "priceAt": "2026-12-13T08:13:19Z",
+     "priceAt": "2026-12-16T00:27:19Z",
      "img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/SV11B/SV11B_97_R_JP_LG.png"
     },
     {
@@ -2655,7 +2655,7 @@
      "sid": "SV11B",
      "tdx": null,
      "price": 9.17,
-     "priceAt": "2026-12-13T08:13:19Z",
+     "priceAt": "2026-12-16T00:27:19Z",
      "img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/SV11B/SV11B_97_R_JP_LG.png"
     }
    ]
@@ -2676,8 +2676,8 @@
      "sid": "SV11B",
      "img": "https://images.pokemontcg.io/zsv10pt5/87_hires.png",
      "year": "2025",
-     "price": 10.04,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 9.3,
+     "priceAt": "2026-12-16T00:27:19Z"
     },
     {
      "uid": "4653j0og",
@@ -2694,8 +2694,8 @@
      "src": "jp",
      "sid": "SV11B",
      "tdx": null,
-     "price": 10.04,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 9.3,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -2715,8 +2715,8 @@
      "sid": "SV11W",
      "img": "https://images.pokemontcg.io/rsv10pt5/96_hires.png",
      "year": "2025",
-     "price": 13.64,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 12.58,
+     "priceAt": "2026-12-16T00:27:19Z"
     },
     {
      "uid": "3on7g7xx",
@@ -2733,8 +2733,8 @@
      "src": "jp",
      "sid": "SV11W",
      "tdx": null,
-     "price": 13.64,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 12.58,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -2754,8 +2754,8 @@
      "sid": "SV11W",
      "img": "https://images.pokemontcg.io/rsv10pt5/98_hires.png",
      "year": "2025",
-     "price": 5.89,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 6.06,
+     "priceAt": "2026-12-16T00:27:19Z"
     },
     {
      "uid": "cecc2dyj",
@@ -2772,8 +2772,8 @@
      "src": "jp",
      "sid": "SV11W",
      "tdx": null,
-     "price": 5.89,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 6.06,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -2794,8 +2794,8 @@
      "year": "2025",
      "tdx": null,
      "img": "https://images.pokemontcg.io/rsv10pt5/107_hires.png",
-     "price": 10.29,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 10.19,
+     "priceAt": "2026-12-16T00:27:19Z"
     },
     {
      "uid": "2drvo782",
@@ -2812,8 +2812,8 @@
      "src": "jp",
      "sid": "SV11W",
      "tdx": null,
-     "price": 10.29,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 10.19,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -2834,8 +2834,8 @@
      "year": "2025",
      "tdx": null,
      "img": "https://images.pokemontcg.io/rsv10pt5/152_hires.png",
-     "price": 4.27,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 4.15,
+     "priceAt": "2026-12-16T00:27:19Z"
     },
     {
      "uid": "x9cso6xr",
@@ -2852,8 +2852,8 @@
      "src": "jp",
      "sid": "SV11W",
      "tdx": null,
-     "price": 4.27,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 4.15,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -2873,8 +2873,8 @@
      "sid": "M4",
      "img": "https://assets.tcgdex.net/ja/M/M4/095/high.webp",
      "year": "2026",
-     "price": 1.3,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 1.24,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -2894,8 +2894,8 @@
      "sid": "SV11W",
      "img": "https://images.pokemontcg.io/rsv10pt5/155_hires.png",
      "year": "2025",
-     "price": 5.9,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 6.0,
+     "priceAt": "2026-12-16T00:27:19Z"
     },
     {
      "uid": "azqel5gb",
@@ -2912,8 +2912,8 @@
      "src": "jp",
      "sid": "SV11W",
      "tdx": null,
-     "price": 5.9,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 6.0,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -2933,8 +2933,8 @@
      "sid": "SV11W",
      "img": "https://images.pokemontcg.io/rsv10pt5/156_hires.png",
      "year": "2025",
-     "price": 5.35,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 5.39,
+     "priceAt": "2026-12-16T00:27:19Z"
     },
     {
      "uid": "p66e4cuw",
@@ -2951,8 +2951,8 @@
      "src": "jp",
      "sid": "SV11W",
      "tdx": null,
-     "price": 5.35,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 5.39,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -2972,8 +2972,8 @@
      "sid": "SV11B",
      "img": "https://images.pokemontcg.io/zsv10pt5/90_hires.png",
      "year": "2025",
-     "price": 3.91,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 3.92,
+     "priceAt": "2026-12-16T00:27:19Z"
     },
     {
      "uid": "1ts4wjh3",
@@ -2990,8 +2990,8 @@
      "src": "jp",
      "sid": "SV11B",
      "tdx": null,
-     "price": 3.91,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 3.92,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -3011,8 +3011,8 @@
      "sid": "SV11W",
      "img": "https://images.pokemontcg.io/rsv10pt5/99_hires.png",
      "year": "2025",
-     "price": 4.03,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 4.05,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -3032,8 +3032,8 @@
      "sid": "SV11B",
      "img": "https://images.pokemontcg.io/zsv10pt5/116_hires.png",
      "year": "2025",
-     "price": 6.6,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 6.77,
+     "priceAt": "2026-12-16T00:27:19Z"
     },
     {
      "uid": "0wyybtte",
@@ -3050,8 +3050,8 @@
      "src": "jp",
      "sid": "SV11B",
      "tdx": null,
-     "price": 6.6,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 6.77,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -3071,8 +3071,8 @@
      "sid": "SV11B",
      "img": "https://images.pokemontcg.io/zsv10pt5/149_hires.png",
      "year": "2025",
-     "price": 3.47,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 3.37,
+     "priceAt": "2026-12-16T00:27:19Z"
     },
     {
      "uid": "pyprlbqg",
@@ -3089,8 +3089,8 @@
      "src": "jp",
      "sid": "SV11B",
      "tdx": null,
-     "price": 3.47,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 3.37,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -3110,8 +3110,8 @@
      "sid": "SV11B",
      "img": "https://images.pokemontcg.io/zsv10pt5/150_hires.png",
      "year": "2025",
-     "price": 6.05,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 5.98,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -3131,8 +3131,8 @@
      "sid": "SV4M",
      "img": "https://assets.tcgdex.net/ja/SV/SV4M/072/high.webp",
      "year": "2023",
-     "price": 2.48,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 2.72,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -3152,8 +3152,8 @@
      "sid": "SV11W",
      "img": "https://images.pokemontcg.io/rsv10pt5/115_hires.png",
      "year": "2025",
-     "price": 3.47,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 3.58,
+     "priceAt": "2026-12-16T00:27:19Z"
     },
     {
      "uid": "yjc8t5j7",
@@ -3170,8 +3170,8 @@
      "src": "jp",
      "sid": "SV11W",
      "tdx": null,
-     "price": 3.47,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 3.58,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -3191,8 +3191,8 @@
      "sid": "SV11W",
      "img": "https://images.pokemontcg.io/rsv10pt5/128_hires.png",
      "year": "2025",
-     "price": 3.34,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 3.32,
+     "priceAt": "2026-12-16T00:27:19Z"
     },
     {
      "uid": "sgwkm9ez",
@@ -3209,8 +3209,8 @@
      "src": "jp",
      "sid": "SV11W",
      "tdx": null,
-     "price": 3.34,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 3.32,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -3231,7 +3231,7 @@
      "img": "https://images.pokemontcg.io/rsv10pt5/120_hires.png",
      "year": "2025",
      "price": 4.3,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "priceAt": "2026-12-16T00:27:19Z"
     },
     {
      "uid": "6rokkgnn",
@@ -3249,7 +3249,7 @@
      "sid": "SV11W",
      "tdx": null,
      "price": 4.3,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -3269,8 +3269,8 @@
      "sid": "SV6",
      "img": "https://assets.tcgdex.net/ja/SV/SV6/109/high.webp",
      "year": "2024",
-     "price": 1.72,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 1.66,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -3291,7 +3291,7 @@
      "img": "https://images.pokemontcg.io/zsv10pt5/127_hires.png",
      "year": "2025",
      "price": 6.31,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "priceAt": "2026-12-16T00:27:19Z"
     },
     {
      "uid": "r31bwj81",
@@ -3309,7 +3309,7 @@
      "sid": "SV11B",
      "tdx": null,
      "price": 6.31,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -3329,8 +3329,8 @@
      "sid": "SV11B",
      "img": "https://images.pokemontcg.io/zsv10pt5/103_hires.png",
      "year": "2025",
-     "price": 4.9,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 5.03,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -3350,8 +3350,8 @@
      "sid": "SV11B",
      "img": "https://images.pokemontcg.io/zsv10pt5/104_hires.png",
      "year": "2025",
-     "price": 4.61,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 4.48,
+     "priceAt": "2026-12-16T00:27:19Z"
     },
     {
      "uid": "cywfetqq",
@@ -3368,8 +3368,8 @@
      "src": "jp",
      "sid": "SV11B",
      "tdx": null,
-     "price": 4.61,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 4.48,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -3390,7 +3390,7 @@
      "img": "https://images.pokemontcg.io/zsv10pt5/128_hires.png",
      "year": "2025",
      "price": 3.23,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -3410,8 +3410,8 @@
      "sid": "SV11W",
      "img": "https://images.pokemontcg.io/rsv10pt5/130_hires.png",
      "year": "2025",
-     "price": 2.82,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 2.94,
+     "priceAt": "2026-12-16T00:27:19Z"
     },
     {
      "uid": "spmd5g8j",
@@ -3428,8 +3428,8 @@
      "src": "jp",
      "sid": "SV11W",
      "tdx": null,
-     "price": 2.82,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 2.94,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -3449,8 +3449,8 @@
      "sid": "SV11B",
      "img": "https://images.pokemontcg.io/zsv10pt5/133_hires.png",
      "year": "2025",
-     "price": 3.76,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 3.73,
+     "priceAt": "2026-12-16T00:27:19Z"
     },
     {
      "uid": "q57fln6e",
@@ -3467,8 +3467,8 @@
      "src": "jp",
      "sid": "SV11B",
      "tdx": null,
-     "price": 3.76,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 3.73,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -3488,8 +3488,8 @@
      "sid": "SV11B",
      "img": "https://images.pokemontcg.io/zsv10pt5/136_hires.png",
      "year": "2025",
-     "price": 3.33,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 3.17,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -3510,7 +3510,7 @@
      "img": "https://images.pokemontcg.io/zsv10pt5/97_hires.png",
      "year": "2025",
      "price": 6.74,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -3530,8 +3530,8 @@
      "sid": "SV11B",
      "img": "https://images.pokemontcg.io/zsv10pt5/98_hires.png",
      "year": "2025",
-     "price": 4.48,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 4.47,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -3551,8 +3551,8 @@
      "sid": "SV11B",
      "img": "https://images.pokemontcg.io/zsv10pt5/93_hires.png",
      "year": "2025",
-     "price": 2.31,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 2.22,
+     "priceAt": "2026-12-16T00:27:19Z"
     },
     {
      "uid": "9gp8yttt",
@@ -3569,8 +3569,8 @@
      "src": "jp",
      "sid": "SV11B",
      "tdx": null,
-     "price": 2.31,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 2.22,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -3589,8 +3589,8 @@
      "src": "jp",
      "sid": "M6a",
      "year": "2026",
-     "price": 0.76,
-     "priceAt": "2026-12-13T08:13:19Z",
+     "price": 0.79,
+     "priceAt": "2026-12-16T00:27:19Z",
      "img": "https://images.scrydex.com/pokemon/me55-140/large"
     }
    ]
@@ -3612,7 +3612,7 @@
      "img": "https://images.pokemontcg.io/rsv10pt5/139_hires.png",
      "year": "2025",
      "price": 4.35,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "priceAt": "2026-12-16T00:27:19Z"
     },
     {
      "uid": "ik1y29zq",
@@ -3630,7 +3630,7 @@
      "sid": "SV11W",
      "tdx": null,
      "price": 4.35,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -3650,8 +3650,8 @@
      "sid": "SV11W",
      "img": "https://images.pokemontcg.io/rsv10pt5/121_hires.png",
      "year": "2025",
-     "price": 3.65,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 3.68,
+     "priceAt": "2026-12-16T00:27:19Z"
     },
     {
      "uid": "h9j67vd4",
@@ -3668,8 +3668,8 @@
      "src": "jp",
      "sid": "SV11W",
      "tdx": null,
-     "price": 3.65,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 3.68,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -3689,8 +3689,8 @@
      "sid": "SV11W",
      "img": "https://images.pokemontcg.io/rsv10pt5/123_hires.png",
      "year": "2025",
-     "price": 4.21,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 4.3,
+     "priceAt": "2026-12-16T00:27:19Z"
     },
     {
      "uid": "86a4hmmf",
@@ -3707,8 +3707,8 @@
      "src": "jp",
      "sid": "SV11W",
      "tdx": null,
-     "price": 4.21,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 4.3,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -3728,7 +3728,7 @@
      "sid": "SV11W",
      "year": "2025",
      "price": 5.26,
-     "priceAt": "2026-12-13T08:13:19Z",
+     "priceAt": "2026-12-16T00:27:19Z",
      "img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/SV11W/SV11W_129_R_JP_LG.png"
     },
     {
@@ -3746,7 +3746,7 @@
      "sid": "SV11W",
      "tdx": null,
      "price": 5.26,
-     "priceAt": "2026-12-13T08:13:19Z",
+     "priceAt": "2026-12-16T00:27:19Z",
      "img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/SV11W/SV11W_129_R_JP_LG.png"
     }
    ]
@@ -3767,8 +3767,8 @@
      "sid": "SV11W",
      "img": "https://images.pokemontcg.io/rsv10pt5/132_hires.png",
      "year": "2025",
-     "price": 4.65,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 4.82,
+     "priceAt": "2026-12-16T00:27:19Z"
     },
     {
      "uid": "gbg2bkk4",
@@ -3785,8 +3785,8 @@
      "src": "jp",
      "sid": "SV11W",
      "tdx": null,
-     "price": 4.65,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 4.82,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -3806,8 +3806,8 @@
      "sid": "SV11W",
      "img": "https://images.pokemontcg.io/rsv10pt5/140_hires.png",
      "year": "2025",
-     "price": 4.93,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 4.87,
+     "priceAt": "2026-12-16T00:27:19Z"
     },
     {
      "uid": "3ei96kb0",
@@ -3824,8 +3824,8 @@
      "src": "jp",
      "sid": "SV11W",
      "tdx": null,
-     "price": 4.93,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 4.87,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -3845,8 +3845,8 @@
      "sid": "SV11W",
      "img": "https://images.pokemontcg.io/rsv10pt5/141_hires.png",
      "year": "2025",
-     "price": 3.58,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 3.33,
+     "priceAt": "2026-12-16T00:27:19Z"
     },
     {
      "uid": "s423o551",
@@ -3863,8 +3863,8 @@
      "src": "jp",
      "sid": "SV11W",
      "tdx": null,
-     "price": 3.58,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 3.33,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -3884,8 +3884,8 @@
      "sid": "SV11W",
      "img": "https://images.pokemontcg.io/rsv10pt5/124_hires.png",
      "year": "2025",
-     "price": 8.14,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 8.27,
+     "priceAt": "2026-12-16T00:27:19Z"
     },
     {
      "uid": "hxrkb5hm",
@@ -3902,8 +3902,8 @@
      "src": "jp",
      "sid": "SV11W",
      "tdx": null,
-     "price": 8.14,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 8.27,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -3923,8 +3923,8 @@
      "sid": "SV2P",
      "img": "https://assets.tcgdex.net/ja/SV/SV2P/078/high.webp",
      "year": "2023",
-     "price": 6.37,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 6.14,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -3944,7 +3944,7 @@
      "sid": "SV11W",
      "year": "2025",
      "price": 3.96,
-     "priceAt": "2026-12-13T08:13:19Z",
+     "priceAt": "2026-12-16T00:27:19Z",
      "img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/SV11W/SV11W_123_R_JP_LG.png"
     },
     {
@@ -3962,7 +3962,7 @@
      "sid": "SV11W",
      "tdx": null,
      "price": 3.96,
-     "priceAt": "2026-12-13T08:13:19Z",
+     "priceAt": "2026-12-16T00:27:19Z",
      "img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/SV11W/SV11W_123_R_JP_LG.png"
     }
    ]
@@ -3983,8 +3983,8 @@
      "sid": "SV11B",
      "img": "https://images.pokemontcg.io/zsv10pt5/118_hires.png",
      "year": "2025",
-     "price": 13.62,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 14.16,
+     "priceAt": "2026-12-16T00:27:19Z"
     },
     {
      "uid": "ut99zu4u",
@@ -4001,8 +4001,8 @@
      "src": "jp",
      "sid": "SV11B",
      "tdx": null,
-     "price": 13.62,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 14.16,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -4021,8 +4021,8 @@
      "src": "jp",
      "sid": "SV11B",
      "year": "2025",
-     "price": 2.34,
-     "priceAt": "2026-12-13T08:13:19Z",
+     "price": 2.45,
+     "priceAt": "2026-12-16T00:27:19Z",
      "img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/SV11B/SV11B_125_R_JP_LG.png"
     },
     {
@@ -4039,8 +4039,8 @@
      "src": "jp",
      "sid": "SV11B",
      "tdx": null,
-     "price": 2.34,
-     "priceAt": "2026-12-13T08:13:19Z",
+     "price": 2.45,
+     "priceAt": "2026-12-16T00:27:19Z",
      "img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/SV11B/SV11B_125_R_JP_LG.png"
     }
    ]
@@ -4061,8 +4061,8 @@
      "sid": "SV11W",
      "img": "https://images.pokemontcg.io/rsv10pt5/110_hires.png",
      "year": "2025",
-     "price": 6.91,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 6.68,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -4082,8 +4082,8 @@
      "sid": "SV11W",
      "img": "https://images.pokemontcg.io/rsv10pt5/91_hires.png",
      "year": "2025",
-     "price": 8.83,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 8.72,
+     "priceAt": "2026-12-16T00:27:19Z"
     },
     {
      "uid": "grchn7ok",
@@ -4100,8 +4100,8 @@
      "src": "jp",
      "sid": "SV11W",
      "tdx": null,
-     "price": 8.83,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 8.72,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -4121,8 +4121,8 @@
      "sid": "SV11B",
      "img": "https://images.pokemontcg.io/zsv10pt5/94_hires.png",
      "year": "2025",
-     "price": 8.67,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 8.04,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -4143,7 +4143,7 @@
      "img": "https://images.pokemontcg.io/zsv10pt5/95_hires.png",
      "year": "2025",
      "price": 7.88,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "priceAt": "2026-12-16T00:27:19Z"
     },
     {
      "uid": "km0luxy9",
@@ -4161,7 +4161,7 @@
      "sid": "SV11B",
      "tdx": null,
      "price": 7.88,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -4181,8 +4181,8 @@
      "sid": "SV11W",
      "img": "https://images.pokemontcg.io/rsv10pt5/126_hires.png",
      "year": "2025",
-     "price": 7.44,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 7.49,
+     "priceAt": "2026-12-16T00:27:19Z"
     },
     {
      "uid": "op0dhfvi",
@@ -4199,8 +4199,8 @@
      "src": "jp",
      "sid": "SV11W",
      "tdx": null,
-     "price": 7.44,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 7.49,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -4220,8 +4220,8 @@
      "sid": "SV11B",
      "img": "https://images.pokemontcg.io/zsv10pt5/108_hires.png",
      "year": "2025",
-     "price": 4.27,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 4.17,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -4242,7 +4242,7 @@
      "img": "https://images.pokemontcg.io/rsv10pt5/117_hires.png",
      "year": "2025",
      "price": 4.17,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "priceAt": "2026-12-16T00:27:19Z"
     },
     {
      "uid": "nahby3vy",
@@ -4260,7 +4260,7 @@
      "sid": "SV11W",
      "tdx": null,
      "price": 4.17,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -4280,8 +4280,8 @@
      "sid": "SV3a",
      "img": "https://assets.tcgdex.net/ja/SV/SV3a/072/high.webp",
      "year": "2023",
-     "price": 1.79,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 1.82,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -4301,7 +4301,7 @@
      "sid": "SV11W",
      "year": "2025",
      "price": 3.11,
-     "priceAt": "2026-12-13T08:13:19Z",
+     "priceAt": "2026-12-16T00:27:19Z",
      "img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/SV11W/SV11W_147_R_JP_LG.png"
     },
     {
@@ -4319,7 +4319,7 @@
      "sid": "SV11W",
      "tdx": null,
      "price": 3.11,
-     "priceAt": "2026-12-13T08:13:19Z",
+     "priceAt": "2026-12-16T00:27:19Z",
      "img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/SV11W/SV11W_147_R_JP_LG.png"
     }
    ]
@@ -4340,8 +4340,8 @@
      "sid": "SV11B",
      "img": "https://images.pokemontcg.io/zsv10pt5/114_hires.png",
      "year": "2025",
-     "price": 3.61,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 3.49,
+     "priceAt": "2026-12-16T00:27:19Z"
     },
     {
      "uid": "elneumjz",
@@ -4358,8 +4358,8 @@
      "src": "jp",
      "sid": "SV11B",
      "tdx": null,
-     "price": 3.61,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 3.49,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -4379,8 +4379,8 @@
      "sid": "SV11B",
      "img": "https://images.pokemontcg.io/zsv10pt5/121_hires.png",
      "year": "2025",
-     "price": 2.23,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 2.13,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -4399,8 +4399,8 @@
      "src": "jp",
      "sid": "SV11B",
      "year": "2025",
-     "price": 15.93,
-     "priceAt": "2026-12-13T08:13:19Z",
+     "price": 14.9,
+     "priceAt": "2026-12-16T00:27:19Z",
      "img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/SV11B/SV11B_102_R_JP_LG.png"
     },
     {
@@ -4417,8 +4417,8 @@
      "src": "jp",
      "sid": "SV11B",
      "tdx": null,
-     "price": 15.93,
-     "priceAt": "2026-12-13T08:13:19Z",
+     "price": 14.9,
+     "priceAt": "2026-12-16T00:27:19Z",
      "img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/SV11B/SV11B_102_R_JP_LG.png"
     }
    ]
@@ -4439,8 +4439,8 @@
      "sid": "SV11B",
      "img": "https://images.pokemontcg.io/zsv10pt5/146_hires.png",
      "year": "2025",
-     "price": 4.93,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 4.6,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -4460,8 +4460,8 @@
      "sid": "SV11B",
      "img": "https://images.pokemontcg.io/zsv10pt5/147_hires.png",
      "year": "2025",
-     "price": 10.13,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 10.0,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -4481,8 +4481,8 @@
      "sid": "SV11B",
      "img": "https://images.pokemontcg.io/zsv10pt5/110_hires.png",
      "year": "2025",
-     "price": 4.06,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 3.92,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -4502,8 +4502,8 @@
      "sid": "SV11B",
      "img": "https://images.pokemontcg.io/zsv10pt5/111_hires.png",
      "year": "2025",
-     "price": 4.59,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 4.41,
+     "priceAt": "2026-12-16T00:27:19Z"
     },
     {
      "uid": "gf7blzm1",
@@ -4520,8 +4520,8 @@
      "src": "jp",
      "sid": "SV11B",
      "tdx": null,
-     "price": 4.59,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 4.41,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -4541,8 +4541,8 @@
      "sid": "SV11W",
      "img": "https://images.pokemontcg.io/rsv10pt5/93_hires.png",
      "year": "2025",
-     "price": 3.43,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 3.37,
+     "priceAt": "2026-12-16T00:27:19Z"
     },
     {
      "uid": "ta8wy18a",
@@ -4559,8 +4559,8 @@
      "src": "jp",
      "sid": "SV11W",
      "tdx": null,
-     "price": 3.43,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 3.37,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -4580,8 +4580,8 @@
      "sid": "SV11W",
      "img": "https://images.pokemontcg.io/rsv10pt5/118_hires.png",
      "year": "2025",
-     "price": 2.82,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 2.74,
+     "priceAt": "2026-12-16T00:27:19Z"
     },
     {
      "uid": "tlnpfo2n",
@@ -4598,8 +4598,8 @@
      "src": "jp",
      "sid": "SV11W",
      "tdx": null,
-     "price": 2.82,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 2.74,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -4619,8 +4619,8 @@
      "sid": "SV11W",
      "img": "https://images.pokemontcg.io/rsv10pt5/134_hires.png",
      "year": "2025",
-     "price": 4.71,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 4.68,
+     "priceAt": "2026-12-16T00:27:19Z"
     },
     {
      "uid": "vafh4nn7",
@@ -4637,8 +4637,8 @@
      "src": "jp",
      "sid": "SV11W",
      "tdx": null,
-     "price": 4.71,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 4.68,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -4659,8 +4659,8 @@
      "img": "https://images.pokemontcg.io/swsh12tg/TG09_hires.png",
      "year": "2022",
      "tdx": "swsh12tg-TG09",
-     "price": 3.52,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 3.62,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -4680,8 +4680,8 @@
      "sid": "SV11B",
      "img": "https://images.pokemontcg.io/zsv10pt5/123_hires.png",
      "year": "2025",
-     "price": 5.12,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 5.05,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -4701,8 +4701,8 @@
      "sid": "SV11B",
      "img": "https://images.pokemontcg.io/zsv10pt5/142_hires.png",
      "year": "2025",
-     "price": 2.92,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 2.98,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -4722,8 +4722,8 @@
      "sid": "SV11B",
      "img": "https://images.pokemontcg.io/zsv10pt5/143_hires.png",
      "year": "2025",
-     "price": 4.21,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 4.32,
+     "priceAt": "2026-12-16T00:27:19Z"
     },
     {
      "uid": "0f9kkapi",
@@ -4740,8 +4740,8 @@
      "src": "jp",
      "sid": "SV11B",
      "tdx": null,
-     "price": 4.21,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 4.32,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -4761,8 +4761,8 @@
      "sid": "SV11W",
      "img": "https://images.pokemontcg.io/rsv10pt5/170_hires.png",
      "year": "2025",
-     "price": 9.26,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 9.42,
+     "priceAt": "2026-12-16T00:27:19Z"
     },
     {
      "uid": "gnv4texi",
@@ -4779,8 +4779,8 @@
      "src": "jp",
      "sid": "SV11W",
      "tdx": null,
-     "price": 9.26,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 9.42,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -4799,8 +4799,8 @@
      "src": "jp",
      "sid": "SV11W",
      "year": "2025",
-     "price": 3.31,
-     "priceAt": "2026-12-13T08:13:19Z",
+     "price": 3.29,
+     "priceAt": "2026-12-16T00:27:19Z",
      "img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/SV11W/SV11W_156_R_JP_LG.png"
     },
     {
@@ -4817,8 +4817,8 @@
      "src": "jp",
      "sid": "SV11W",
      "tdx": null,
-     "price": 3.31,
-     "priceAt": "2026-12-13T08:13:19Z",
+     "price": 3.29,
+     "priceAt": "2026-12-16T00:27:19Z",
      "img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/SV11W/SV11W_156_R_JP_LG.png"
     }
    ]
@@ -4838,8 +4838,8 @@
      "src": "jp",
      "sid": "SV11W",
      "year": "2025",
-     "price": 3.21,
-     "priceAt": "2026-12-13T08:13:19Z",
+     "price": 3.3,
+     "priceAt": "2026-12-16T00:27:19Z",
      "img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/SV11W/SV11W_157_R_JP_LG.png"
     }
    ]
@@ -4860,7 +4860,7 @@
      "sid": "SV11B",
      "year": "2025",
      "price": 3.25,
-     "priceAt": "2026-12-13T08:13:19Z",
+     "priceAt": "2026-12-16T00:27:19Z",
      "img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/SV11B/SV11B_144_R_JP_LG.png"
     },
     {
@@ -4878,7 +4878,7 @@
      "sid": "SV11B",
      "tdx": null,
      "price": 3.25,
-     "priceAt": "2026-12-13T08:13:19Z",
+     "priceAt": "2026-12-16T00:27:19Z",
      "img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/SV11B/SV11B_144_R_JP_LG.png"
     }
    ]
@@ -4898,8 +4898,8 @@
      "src": "jp",
      "sid": "SV11B",
      "year": "2025",
-     "price": 3.72,
-     "priceAt": "2026-12-13T08:13:19Z",
+     "price": 3.68,
+     "priceAt": "2026-12-16T00:27:19Z",
      "img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/SV11B/SV11B_145_R_JP_LG.png"
     }
    ]
@@ -4920,8 +4920,8 @@
      "sid": "SV11W",
      "img": "https://images.pokemontcg.io/rsv10pt5/150_hires.png",
      "year": "2025",
-     "price": 3.43,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 3.45,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -4941,8 +4941,8 @@
      "sid": "SV11W",
      "img": "https://images.pokemontcg.io/rsv10pt5/146_hires.png",
      "year": "2025",
-     "price": 6.48,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 6.34,
+     "priceAt": "2026-12-16T00:27:19Z"
     },
     {
      "uid": "8yhbnbgn",
@@ -4959,8 +4959,8 @@
      "src": "jp",
      "sid": "SV11W",
      "tdx": null,
-     "price": 6.48,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 6.34,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -4981,7 +4981,7 @@
      "img": "https://images.pokemontcg.io/rsv10pt5/147_hires.png",
      "year": "2025",
      "price": 4.05,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "priceAt": "2026-12-16T00:27:19Z"
     },
     {
      "uid": "7bjzfpi4",
@@ -4999,7 +4999,7 @@
      "sid": "SV11W",
      "tdx": null,
      "price": 4.05,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -5019,8 +5019,8 @@
      "sid": "SV8",
      "img": "https://assets.tcgdex.net/ja/SV/SV8/108/high.webp",
      "year": "2024",
-     "price": 1.41,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 1.33,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -5040,8 +5040,8 @@
      "sid": "SV11B",
      "img": "https://images.pokemontcg.io/zsv10pt5/144_hires.png",
      "year": "2025",
-     "price": 6.09,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 5.89,
+     "priceAt": "2026-12-16T00:27:19Z"
     },
     {
      "uid": "c3l322yz",
@@ -5058,8 +5058,8 @@
      "src": "jp",
      "sid": "SV11B",
      "tdx": null,
-     "price": 6.09,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 5.89,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -5078,8 +5078,8 @@
      "src": "jp",
      "sid": "SV11B",
      "year": "2025",
-     "price": 4.08,
-     "priceAt": "2026-12-13T08:13:19Z",
+     "price": 3.66,
+     "priceAt": "2026-12-16T00:27:19Z",
      "img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/SV11B/SV11B_120_R_JP_LG.png"
     },
     {
@@ -5096,8 +5096,8 @@
      "src": "jp",
      "sid": "SV11B",
      "tdx": null,
-     "price": 4.08,
-     "priceAt": "2026-12-13T08:13:19Z",
+     "price": 3.66,
+     "priceAt": "2026-12-16T00:27:19Z",
      "img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/SV11B/SV11B_120_R_JP_LG.png"
     }
    ]
@@ -5118,8 +5118,8 @@
      "sid": "SV9",
      "img": "https://assets.tcgdex.net/ja/SV/SV9/109/high.webp",
      "year": "2025",
-     "price": 20.2,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 20.54,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -5138,8 +5138,8 @@
      "src": "jp",
      "sid": "M2a",
      "year": "2025",
-     "price": 2.38,
-     "priceAt": "2026-12-13T08:13:19Z",
+     "price": 2.8,
+     "priceAt": "2026-12-16T00:27:19Z",
      "img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M2a/M2a_210_R_JP_LG.png"
     }
    ]
@@ -5160,8 +5160,8 @@
      "sid": "SV11W",
      "img": "https://images.pokemontcg.io/rsv10pt5/167_hires.png",
      "year": "2025",
-     "price": 33.8,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 32.28,
+     "priceAt": "2026-12-16T00:27:19Z"
     },
     {
      "uid": "xofnqnra",
@@ -5178,8 +5178,8 @@
      "src": "jp",
      "sid": "SV11W",
      "tdx": null,
-     "price": 33.8,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 32.28,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -5215,8 +5215,8 @@
      "img": "https://images.scrydex.com/pokemon/me4-87/large",
      "year": "2026",
      "tdx": "me04-087",
-     "price": 3.57,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 3.51,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -5246,8 +5246,8 @@
      "year": "2026",
      "img": "https://assets.tcgdex.net/ja/M/M4/085/high.webp",
      "art": true,
-     "price": 1.9,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 1.87,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -5268,7 +5268,7 @@
      "img": "https://images.scrydex.com/pokemon/me3-91/large",
      "year": "2026",
      "price": 2.02,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -5288,8 +5288,8 @@
      "sid": "M3",
      "img": "https://images.scrydex.com/pokemon/me3-89/large",
      "year": "2026",
-     "price": 1.42,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 1.44,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -5310,8 +5310,8 @@
      "img": "https://images.pokemontcg.io/sv8/193_hires.png",
      "year": "2024",
      "tdx": "sv08-193",
-     "price": 4.7,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 4.65,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -5331,8 +5331,8 @@
      "sid": "M1S",
      "img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M1S/M1S_66_R_JP_LG.png",
      "year": "2025",
-     "price": 2.15,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 2.03,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -5352,8 +5352,8 @@
      "sid": "SV1a",
      "img": "https://assets.tcgdex.net/ja/SV/SV1a/077/high.webp",
      "year": "2023",
-     "price": 2.26,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 2.38,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -5373,8 +5373,8 @@
      "sid": "M3",
      "img": "https://images.scrydex.com/pokemon/me3-95/large",
      "year": "2026",
-     "price": 4.25,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 4.03,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -5395,7 +5395,7 @@
      "img": "https://assets.tcgdex.net/ja/SV/SV3a/073/high.webp",
      "year": "2023",
      "price": 2.45,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -5416,7 +5416,7 @@
      "year": "2025",
      "tdx": null,
      "price": 12.59,
-     "priceAt": "2026-12-13T08:13:19Z",
+     "priceAt": "2026-12-16T00:27:19Z",
      "img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/MC/MC_750_R_JP_LG.png"
     }
    ]
@@ -5436,8 +5436,8 @@
      "src": "jp",
      "sid": "M6",
      "year": "2026",
-     "price": 2.07,
-     "priceAt": "2026-12-13T08:13:19Z",
+     "price": 2.08,
+     "priceAt": "2026-12-16T00:27:19Z",
      "img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M6/M6_85_R_JP_LG.png"
     }
    ]
@@ -5458,8 +5458,8 @@
      "sid": "M1S",
      "img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M1S/M1S_68_R_JP_LG.png",
      "year": "2025",
-     "price": 1.04,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 1.0,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -5479,8 +5479,8 @@
      "sid": "M2a",
      "img": "https://images.scrydex.com/pokemon/me2pt5-229/large",
      "year": "2025",
-     "price": 0.89,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 0.86,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -5500,8 +5500,8 @@
      "sid": "M3",
      "img": "https://images.scrydex.com/pokemon/me3-92/large",
      "year": "2026",
-     "price": 1.65,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 1.35,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -5521,8 +5521,8 @@
      "sid": "M3",
      "img": "https://images.scrydex.com/pokemon/me3-93/large",
      "year": "2026",
-     "price": 4.38,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 4.13,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -5542,7 +5542,7 @@
      "sid": "MC",
      "year": "2025",
      "price": 10.32,
-     "priceAt": "2026-12-13T08:13:19Z",
+     "priceAt": "2026-12-16T00:27:19Z",
      "img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/MC/MC_752_R_JP_LG.png"
     }
    ]
@@ -5563,8 +5563,8 @@
      "sid": "M4",
      "img": "https://assets.tcgdex.net/ja/M/M4/093/high.webp",
      "year": "2026",
-     "price": 1.71,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 1.61,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -5585,8 +5585,8 @@
      "sid": "M2a",
      "img": "https://images.scrydex.com/pokemon/me2pt5-237/large",
      "year": "2025",
-     "price": 0.8,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 0.84,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -5606,8 +5606,8 @@
      "sid": "SV9",
      "img": "https://assets.tcgdex.net/ja/SV/SV9/111/high.webp",
      "year": "2025",
-     "price": 2.84,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 2.72,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -5629,7 +5629,7 @@
      "tdx": "me03-090",
      "img": "https://images.scrydex.com/pokemon/me3-90/large",
      "price": 4.06,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -5649,8 +5649,8 @@
      "sid": "M5",
      "img": "https://images.scrydex.com/pokemon/me5-88/large",
      "year": "2026",
-     "price": 2.13,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 2.05,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -5670,8 +5670,8 @@
      "sid": "M5",
      "img": "https://images.scrydex.com/pokemon/me5-94/large",
      "year": "2026",
-     "price": 1.45,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 1.47,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -5691,8 +5691,8 @@
      "sid": "M1L",
      "img": "https://images.pokemontcg.io/me1/153_hires.png",
      "year": "2025",
-     "price": 1.45,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 1.33,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -5712,7 +5712,7 @@
      "sid": "MC",
      "year": "2025",
      "price": 4.69,
-     "priceAt": "2026-12-13T08:13:19Z",
+     "priceAt": "2026-12-16T00:27:19Z",
      "img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/MC/MC_747_R_JP_LG.png"
     }
    ]
@@ -5733,8 +5733,8 @@
      "sid": "SV7",
      "img": "https://assets.tcgdex.net/ja/SV/SV7/107/high.webp",
      "year": "2024",
-     "price": 1.32,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 1.27,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -5754,8 +5754,8 @@
      "sid": "S12a",
      "img": "https://assets.tcgdex.net/ja/S/S12a/176/high.webp",
      "year": "2022",
-     "price": 2.47,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 2.21,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -5776,8 +5776,8 @@
      "img": "https://images.pokemontcg.io/sv9/166_hires.png",
      "year": "2025",
      "tdx": "sv09-166",
-     "price": 2.48,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 2.55,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -5797,8 +5797,8 @@
      "sid": "SV5K",
      "img": "https://assets.tcgdex.net/ja/SV/SV5K/078/high.webp",
      "year": "2024",
-     "price": 1.8,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 1.76,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -5818,8 +5818,8 @@
      "sid": "SV7a",
      "img": "https://assets.tcgdex.net/ja/SV/SV7a/066/high.webp",
      "year": "2024",
-     "price": 1.5,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 1.36,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -5839,8 +5839,8 @@
      "sid": "M1S",
      "img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M1S/M1S_75_R_JP_LG.png",
      "year": "2025",
-     "price": 1.73,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 1.65,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -5860,8 +5860,8 @@
      "sid": "SV6a",
      "img": "https://assets.tcgdex.net/ja/SV/SV6a/076/high.webp",
      "year": "2024",
-     "price": 2.14,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 2.44,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -5881,8 +5881,8 @@
      "sid": "S12a",
      "img": "https://assets.tcgdex.net/ja/S/S12a/187/high.webp",
      "year": "2022",
-     "price": 1.42,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 1.45,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -5902,8 +5902,8 @@
      "sid": "S8b",
      "img": "https://assets.tcgdex.net/ja/S/S8b/212/high.webp",
      "year": "2021",
-     "price": 1.27,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 1.38,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -5923,8 +5923,8 @@
      "sid": "SV2D",
      "img": "https://assets.tcgdex.net/ja/SV/SV2D/075/high.webp",
      "year": "2023",
-     "price": 1.22,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 1.19,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -5944,8 +5944,8 @@
      "sid": "M5",
      "img": "https://images.scrydex.com/pokemon/me5-95/large",
      "year": "2026",
-     "price": 1.41,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 1.46,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -5966,7 +5966,7 @@
      "img": "https://assets.tcgdex.net/ja/SV/SV7/105/high.webp",
      "year": "2024",
      "price": 1.31,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -5987,8 +5987,8 @@
      "sid": "M2a",
      "img": "https://images.scrydex.com/pokemon/me2pt5-238/large",
      "year": "2025",
-     "price": 2.6,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 3.45,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -6008,8 +6008,8 @@
      "sid": "M5",
      "img": "https://images.scrydex.com/pokemon/me5-91/large",
      "year": "2026",
-     "price": 1.9,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 1.91,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -6028,8 +6028,8 @@
      "src": "jp",
      "sid": "M6a",
      "year": "2026",
-     "price": 0.81,
-     "priceAt": "2026-12-13T08:13:19Z",
+     "price": 0.79,
+     "priceAt": "2026-12-16T00:27:19Z",
      "img": "https://images.scrydex.com/pokemon/me55-143/large"
     }
    ]
@@ -6051,7 +6051,7 @@
      "img": "https://assets.tcgdex.net/ja/SV/SV6a/065/high.webp",
      "year": "2024",
      "price": 1.51,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -6071,8 +6071,8 @@
      "sid": "M1L",
      "img": "https://images.pokemontcg.io/me1/146_hires.png",
      "year": "2025",
-     "price": 2.36,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 2.4,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -6092,8 +6092,8 @@
      "sid": "SV7",
      "img": "https://assets.tcgdex.net/ja/SV/SV7/109/high.webp",
      "year": "2024",
-     "price": 3.56,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 3.4,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -6113,8 +6113,8 @@
      "sid": "SV5M",
      "img": "https://assets.tcgdex.net/ja/SV/SV5M/081/high.webp",
      "year": "2024",
-     "price": 2.52,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 2.46,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -6134,8 +6134,8 @@
      "sid": "SV7",
      "img": "https://assets.tcgdex.net/ja/SV/SV7/106/high.webp",
      "year": "2024",
-     "price": 3.22,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 2.99,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -6156,8 +6156,8 @@
      "img": "https://images.pokemontcg.io/me1/142_hires.png",
      "year": "2025",
      "tdx": "me01-142",
-     "price": 2.75,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 2.77,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -6177,8 +6177,8 @@
      "sid": "SV2P",
      "img": "https://assets.tcgdex.net/ja/SV/SV2P/082/high.webp",
      "year": "2023",
-     "price": 3.32,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 3.53,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -6199,8 +6199,8 @@
      "img": "https://images.pokemontcg.io/swsh12tg/TG18_hires.png",
      "year": "2022",
      "tdx": "swsh12tg-TG18",
-     "price": 11.03,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 11.9,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -6220,8 +6220,8 @@
      "sid": "SV4M",
      "img": "https://assets.tcgdex.net/ja/SV/SV4M/067/high.webp",
      "year": "2023",
-     "price": 1.64,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 1.46,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -6242,8 +6242,8 @@
      "sid": "SV10",
      "img": "https://assets.tcgdex.net/ja/SV/SV10/104/high.webp",
      "year": "2025",
-     "price": 1.17,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 1.16,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -6263,8 +6263,8 @@
      "sid": "S12a",
      "img": "https://assets.tcgdex.net/ja/S/S12a/192/high.webp",
      "year": "2022",
-     "price": 1.6,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 1.57,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -6284,8 +6284,8 @@
      "sid": "M2",
      "img": "https://images.pokemontcg.io/me2/99_hires.png",
      "year": "2025",
-     "price": 1.15,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 1.02,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -6305,8 +6305,8 @@
      "sid": "SV5a",
      "img": "https://assets.tcgdex.net/ja/SV/SV5a/077/high.webp",
      "year": "2024",
-     "price": 2.48,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 2.57,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -6327,8 +6327,8 @@
      "img": "https://images.pokemontcg.io/sv8/210_hires.png",
      "year": "2024",
      "tdx": "sv08-210",
-     "price": 3.44,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 3.4,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -6348,8 +6348,8 @@
      "sid": "SV7a",
      "img": "https://assets.tcgdex.net/ja/SV/SV7a/075/high.webp",
      "year": "2024",
-     "price": 2.02,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 2.04,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -6369,8 +6369,8 @@
      "sid": "M2",
      "img": "https://images.pokemontcg.io/me2/103_hires.png",
      "year": "2025",
-     "price": 0.94,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 0.91,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -6391,8 +6391,8 @@
      "img": "https://images.pokemontcg.io/swsh11tg/TG14_hires.png",
      "year": "2022",
      "tdx": "swsh11tg-TG14",
-     "price": 5.79,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 5.76,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -6412,8 +6412,8 @@
      "sid": "SV7a",
      "img": "https://assets.tcgdex.net/ja/SV/SV7a/072/high.webp",
      "year": "2024",
-     "price": 3.23,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 3.0,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -6435,8 +6435,8 @@
      "img": "https://images.scrydex.com/pokemon/me2pt5-287/large",
      "year": "2026",
      "tdx": "me02.5-287",
-     "price": 34.05,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 34.12,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -6456,8 +6456,8 @@
      "sid": "M2a",
      "img": "https://images.scrydex.com/pokemon/me2pt5-245/large",
      "year": "2025",
-     "price": 0.91,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 0.86,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -6496,8 +6496,8 @@
      "sid": "S8b",
      "img": "https://assets.tcgdex.net/ja/S/S8b/201/high.webp",
      "year": "2021",
-     "price": 3.2,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 3.03,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -6516,8 +6516,8 @@
      "src": "jp",
      "sid": "M6",
      "year": "2026",
-     "price": 1.3,
-     "priceAt": "2026-12-13T08:13:19Z",
+     "price": 1.38,
+     "priceAt": "2026-12-16T00:27:19Z",
      "img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M6/M6_82_R_JP_LG.png"
     }
    ]
@@ -6538,8 +6538,8 @@
      "sid": "S8b",
      "img": "https://assets.tcgdex.net/ja/S/S8b/192/high.webp",
      "year": "2021",
-     "price": 2.36,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 2.37,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -6560,8 +6560,8 @@
      "img": "https://images.pokemontcg.io/sv3/222_hires.png",
      "year": "2023",
      "tdx": "sv03-222",
-     "price": 3.99,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 4.03,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -6581,8 +6581,8 @@
      "sid": "SV4K",
      "img": "https://assets.tcgdex.net/ja/SV/SV4K/076/high.webp",
      "year": "2023",
-     "price": 7.08,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 8.39,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -6602,8 +6602,8 @@
      "sid": "SV6a",
      "img": "https://assets.tcgdex.net/ja/SV/SV6a/073/high.webp",
      "year": "2024",
-     "price": 3.01,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 2.93,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -6623,8 +6623,8 @@
      "sid": "M2a",
      "img": "https://images.scrydex.com/pokemon/me2pt5-247/large",
      "year": "2025",
-     "price": 1.53,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 1.52,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -6644,8 +6644,8 @@
      "sid": "M2a",
      "img": "https://images.scrydex.com/pokemon/me2pt5-248/large",
      "year": "2025",
-     "price": 0.96,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 0.95,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -6665,8 +6665,8 @@
      "sid": "M2",
      "img": "https://images.pokemontcg.io/me2/100_hires.png",
      "year": "2025",
-     "price": 1.53,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 1.5,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -6686,8 +6686,8 @@
      "sid": "S12a",
      "img": "https://assets.tcgdex.net/ja/S/S12a/232/high.webp",
      "year": "2022",
-     "price": 11.16,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 10.48,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -6706,8 +6706,8 @@
      "src": "jp",
      "sid": "M5",
      "year": "2026",
-     "price": 1.65,
-     "priceAt": "2026-12-13T08:13:19Z",
+     "price": 1.56,
+     "priceAt": "2026-12-16T00:27:19Z",
      "img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M5/M5_90_R_JP_LG.png"
     }
    ]
@@ -6728,8 +6728,8 @@
      "sid": "S9a",
      "img": "https://assets.tcgdex.net/ja/S/S9a/070/high.webp",
      "year": "2022",
-     "price": 1.72,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 1.7,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -6749,8 +6749,8 @@
      "sid": "S9a",
      "img": "https://assets.tcgdex.net/ja/S/S9a/071/high.webp",
      "year": "2022",
-     "price": 1.68,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 1.54,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -6788,7 +6788,7 @@
      "img": "https://assets.tcgdex.net/ja/SV/SV5a/074/high.webp",
      "year": "2024",
      "price": 1.58,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -6808,8 +6808,8 @@
      "sid": "SV1a",
      "img": "https://assets.tcgdex.net/ja/SV/SV1a/076/high.webp",
      "year": "2023",
-     "price": 5.75,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 5.67,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -6829,8 +6829,8 @@
      "sid": "SV1a",
      "img": "https://assets.tcgdex.net/ja/SV/SV1a/082/high.webp",
      "year": "2023",
-     "price": 1.95,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 1.99,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -6850,8 +6850,8 @@
      "year": "2023",
      "img": "https://assets.tcgdex.net/ja/SV/SV3/120/high.webp",
      "art": true,
-     "price": 2.23,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 1.93,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -6872,8 +6872,8 @@
      "img": "https://images.pokemontcg.io/sv10/187_hires.png",
      "year": "2025",
      "tdx": "sv10-187",
-     "price": 4.26,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 4.4,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -6894,8 +6894,8 @@
      "img": "https://images.pokemontcg.io/sv4pt5/226_hires.png",
      "year": "2024",
      "tdx": "sv04.5-226",
-     "price": 1.92,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 2.03,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -6915,8 +6915,8 @@
      "sid": "SV1V",
      "img": "https://assets.tcgdex.net/ja/SV/SV1V/085/high.webp",
      "year": "2023",
-     "price": 7.13,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 6.49,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -6935,8 +6935,8 @@
      "src": "jp",
      "sid": "M6a",
      "year": "2026",
-     "price": 2.2,
-     "priceAt": "2026-12-13T08:13:19Z",
+     "price": 2.15,
+     "priceAt": "2026-12-16T00:27:19Z",
      "img": "https://images.scrydex.com/pokemon/me55-146/large"
     }
    ]
@@ -6957,8 +6957,8 @@
      "sid": "SV1S",
      "img": "https://assets.tcgdex.net/ja/SV/SV1S/079/high.webp",
      "year": "2023",
-     "price": 2.24,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 2.19,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -6978,8 +6978,8 @@
      "sid": "SV2D",
      "img": "https://assets.tcgdex.net/ja/SV/SV2D/078/high.webp",
      "year": "2023",
-     "price": 1.43,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 1.39,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -6999,8 +6999,8 @@
      "sid": "M1L",
      "img": "https://images.pokemontcg.io/me1/147_hires.png",
      "year": "2025",
-     "price": 0.97,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 0.92,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -7019,8 +7019,8 @@
      "src": "jp",
      "sid": "M2",
      "year": "2025",
-     "price": 1.47,
-     "priceAt": "2026-12-13T08:13:19Z",
+     "price": 1.38,
+     "priceAt": "2026-12-16T00:27:19Z",
      "img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M2/M2_83_R_JP_LG.png"
     }
    ]
@@ -7041,8 +7041,8 @@
      "sid": "SV1S",
      "img": "https://assets.tcgdex.net/ja/SV/SV1S/080/high.webp",
      "year": "2023",
-     "price": 3.71,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 3.79,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -7062,8 +7062,8 @@
      "sid": "SV8",
      "img": "https://assets.tcgdex.net/ja/SV/SV8/109/high.webp",
      "year": "2024",
-     "price": 3.78,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 5.25,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -7083,8 +7083,8 @@
      "sid": "SV3",
      "img": "https://assets.tcgdex.net/ja/SV/SV3/112/high.webp",
      "year": "2023",
-     "price": 1.55,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 1.49,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -7104,8 +7104,8 @@
      "sid": "SV6",
      "img": "https://assets.tcgdex.net/ja/SV/SV6/105/high.webp",
      "year": "2024",
-     "price": 2.51,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 2.52,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -7125,8 +7125,8 @@
      "sid": "SV1V",
      "img": "https://assets.tcgdex.net/ja/SV/SV1V/088/high.webp",
      "year": "2023",
-     "price": 1.66,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 1.62,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -7147,8 +7147,8 @@
      "img": "https://images.pokemontcg.io/me1/149_hires.png",
      "year": "2025",
      "tdx": "me01-149",
-     "price": 1.79,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 1.76,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -7168,8 +7168,8 @@
      "sid": "SV2D",
      "img": "https://assets.tcgdex.net/ja/SV/SV2D/080/high.webp",
      "year": "2023",
-     "price": 2.41,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 2.5,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -7190,7 +7190,7 @@
      "img": "https://assets.tcgdex.net/ja/SV/SV1V/080/high.webp",
      "year": "2023",
      "price": 1.44,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -7211,7 +7211,7 @@
      "img": "https://assets.tcgdex.net/ja/SV/SV4M/068/high.webp",
      "year": "2023",
      "price": 2.2,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -7232,7 +7232,7 @@
      "img": "https://assets.tcgdex.net/ja/SV/SV1V/081/high.webp",
      "year": "2023",
      "price": 1.54,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -7252,8 +7252,8 @@
      "sid": "SV2P",
      "img": "https://assets.tcgdex.net/ja/SV/SV2P/079/high.webp",
      "year": "2023",
-     "price": 1.84,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 1.86,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -7273,8 +7273,8 @@
      "sid": "SV4M",
      "img": "https://assets.tcgdex.net/ja/SV/SV4M/073/high.webp",
      "year": "2023",
-     "price": 2.7,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 2.51,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -7294,8 +7294,8 @@
      "sid": "SV2D",
      "img": "https://assets.tcgdex.net/ja/SV/SV2D/077/high.webp",
      "year": "2023",
-     "price": 3.45,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 3.59,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -7316,8 +7316,8 @@
      "img": "https://images.pokemontcg.io/sv4pt5/224_hires.png",
      "year": "2024",
      "tdx": "sv04.5-224",
-     "price": 1.23,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 1.25,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -7337,8 +7337,8 @@
      "sid": "SV1V",
      "img": "https://assets.tcgdex.net/ja/SV/SV1V/089/high.webp",
      "year": "2023",
-     "price": 1.57,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 1.48,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -7358,8 +7358,8 @@
      "sid": "SV8a",
      "img": "https://assets.tcgdex.net/ja/SV/SV8a/207/high.webp",
      "year": "2024",
-     "price": 14.56,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 14.51,
+     "priceAt": "2026-12-16T00:27:19Z"
     },
     {
      "uid": "mu7r4ufc",
@@ -7376,8 +7376,8 @@
      "src": "int",
      "sid": "sv4pt5",
      "tdx": "sv04.5-225",
-     "price": 1.26,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 1.3,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -7398,8 +7398,8 @@
      "img": "https://images.pokemontcg.io/sv3/206_hires.png",
      "year": "2023",
      "tdx": "sv03-206",
-     "price": 1.91,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 1.96,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -7420,8 +7420,8 @@
      "img": "https://images.pokemontcg.io/sv3/224_hires.png",
      "year": "2023",
      "tdx": "sv03-224",
-     "price": 4.07,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 4.16,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -7441,8 +7441,8 @@
      "sid": "SV3a",
      "img": "https://assets.tcgdex.net/ja/SV/SV3a/074/high.webp",
      "year": "2023",
-     "price": 1.75,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 1.79,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -7462,8 +7462,8 @@
      "sid": "SV2P",
      "img": "https://assets.tcgdex.net/ja/SV/SV2P/081/high.webp",
      "year": "2023",
-     "price": 1.54,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 1.6,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -7483,8 +7483,8 @@
      "sid": "SV1V",
      "img": "https://assets.tcgdex.net/ja/SV/SV1V/087/high.webp",
      "year": "2023",
-     "price": 2.92,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 3.23,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -7504,8 +7504,8 @@
      "sid": "M1S",
      "img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M1S/M1S_73_R_JP_LG.png",
      "year": "2025",
-     "price": 1.4,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 1.16,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -7525,8 +7525,8 @@
      "sid": "SV2D",
      "img": "https://assets.tcgdex.net/ja/SV/SV2D/082/high.webp",
      "year": "2023",
-     "price": 1.97,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 2.01,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -7546,8 +7546,8 @@
      "sid": "SV7a",
      "img": "https://assets.tcgdex.net/ja/SV/SV7a/069/high.webp",
      "year": "2024",
-     "price": 2.75,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 2.67,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -7567,8 +7567,8 @@
      "sid": "SV4K",
      "img": "https://assets.tcgdex.net/ja/SV/SV4K/070/high.webp",
      "year": "2023",
-     "price": 2.28,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 2.4,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -7589,8 +7589,8 @@
      "img": "https://images.pokemontcg.io/sv1/207_hires.png",
      "year": "2023",
      "tdx": "sv01-207",
-     "price": 9.34,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 9.4,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -7610,8 +7610,8 @@
      "sid": "SV2D",
      "img": "https://assets.tcgdex.net/ja/SV/SV2D/083/high.webp",
      "year": "2023",
-     "price": 1.63,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 1.64,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -7632,7 +7632,7 @@
      "img": "https://assets.tcgdex.net/ja/SV/SV2P/083/high.webp",
      "year": "2023",
      "price": 1.81,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -7652,8 +7652,8 @@
      "sid": "SV4K",
      "img": "https://assets.tcgdex.net/ja/SV/SV4K/071/high.webp",
      "year": "2023",
-     "price": 3.5,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 3.56,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -7674,8 +7674,8 @@
      "img": "https://images.pokemontcg.io/sv4/207_hires.png",
      "year": "2023",
      "tdx": "sv04-207",
-     "price": 10.89,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 11.59,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -7696,7 +7696,7 @@
      "img": "https://assets.tcgdex.net/ja/SV/SV5K/076/high.webp",
      "year": "2024",
      "price": 1.64,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -7716,8 +7716,8 @@
      "sid": "SV4K",
      "img": "https://assets.tcgdex.net/ja/SV/SV4K/074/high.webp",
      "year": "2023",
-     "price": 1.7,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 4.14,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -7737,8 +7737,8 @@
      "sid": "SV8a",
      "img": "https://assets.tcgdex.net/ja/SV/SV8a/215/high.webp",
      "year": "2024",
-     "price": 3.38,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 3.13,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -7759,8 +7759,8 @@
      "img": "https://images.pokemontcg.io/sv1/248_hires.png",
      "year": "2023",
      "tdx": "sv01-248",
-     "price": 4.91,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 5.05,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -7781,7 +7781,7 @@
      "img": "https://assets.tcgdex.net/ja/SV/SV4M/071/high.webp",
      "year": "2023",
      "price": 2.99,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -7801,8 +7801,8 @@
      "sid": "SV8a",
      "img": "https://assets.tcgdex.net/ja/SV/SV8a/210/high.webp",
      "year": "2024",
-     "price": 3.41,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 3.47,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -7822,8 +7822,8 @@
      "sid": "SV4M",
      "img": "https://assets.tcgdex.net/ja/SV/SV4M/078/high.webp",
      "year": "2023",
-     "price": 2.3,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 2.34,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -7843,8 +7843,8 @@
      "sid": "SV4M",
      "img": "https://assets.tcgdex.net/ja/SV/SV4M/069/high.webp",
      "year": "2023",
-     "price": 1.96,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 2.02,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -7864,8 +7864,8 @@
      "sid": "SV5M",
      "img": "https://assets.tcgdex.net/ja/SV/SV5M/077/high.webp",
      "year": "2024",
-     "price": 1.45,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 1.47,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -7885,8 +7885,8 @@
      "sid": "SV2P",
      "img": "https://assets.tcgdex.net/ja/SV/SV2P/075/high.webp",
      "year": "2023",
-     "price": 6.89,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 6.24,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -7906,8 +7906,8 @@
      "sid": "SV2P",
      "img": "https://assets.tcgdex.net/ja/SV/SV2P/076/high.webp",
      "year": "2023",
-     "price": 8.83,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 8.02,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -7927,8 +7927,8 @@
      "sid": "SV2P",
      "img": "https://assets.tcgdex.net/ja/SV/SV2P/077/high.webp",
      "year": "2023",
-     "price": 8.21,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 7.62,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -7949,7 +7949,7 @@
      "img": "https://assets.tcgdex.net/ja/SV/SV3a/068/high.webp",
      "year": "2023",
      "price": 2.37,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -7970,7 +7970,7 @@
      "img": "https://assets.tcgdex.net/ja/SV/SV8a/220/high.webp",
      "year": "2024",
      "price": 3.44,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -7990,8 +7990,8 @@
      "sid": "SV6",
      "img": "https://assets.tcgdex.net/ja/SV/SV6/110/high.webp",
      "year": "2024",
-     "price": 1.95,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 1.84,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -8011,8 +8011,8 @@
      "sid": "SV6",
      "img": "https://assets.tcgdex.net/ja/SV/SV6/107/high.webp",
      "year": "2024",
-     "price": 3.84,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 3.73,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -8032,8 +8032,8 @@
      "sid": "SV6",
      "img": "https://assets.tcgdex.net/ja/SV/SV6/108/high.webp",
      "year": "2024",
-     "price": 3.21,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 2.95,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -8053,8 +8053,8 @@
      "sid": "SV8a",
      "img": "https://assets.tcgdex.net/ja/SV/SV8a/222/high.webp",
      "year": "2024",
-     "price": 8.51,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 9.4,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -8075,8 +8075,8 @@
      "year": "2024",
      "tdx": "sv05-207",
      "img": "https://images.pokemontcg.io/sv5/207_hires.png",
-     "price": 18.45,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 18.37,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -8095,8 +8095,8 @@
      "src": "jp",
      "sid": "M2a",
      "year": "2025",
-     "price": 24.63,
-     "priceAt": "2026-12-13T08:13:19Z",
+     "price": 24.89,
+     "priceAt": "2026-12-16T00:27:19Z",
      "img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M2a/M2a_223_R_JP_LG.png"
     }
    ]
@@ -8116,8 +8116,8 @@
      "src": "jp",
      "sid": "M2a",
      "year": "2025",
-     "price": 15.33,
-     "priceAt": "2026-12-13T08:13:19Z",
+     "price": 14.96,
+     "priceAt": "2026-12-16T00:27:19Z",
      "img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M2a/M2a_230_R_JP_LG.png"
     }
    ]
@@ -8139,8 +8139,8 @@
      "year": "2026",
      "tdx": "me03-118",
      "img": "https://images.scrydex.com/pokemon/me3-118/large",
-     "price": 32.82,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 31.01,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -8159,8 +8159,8 @@
      "src": "jp",
      "sid": "M2a",
      "year": "2025",
-     "price": 2.67,
-     "priceAt": "2026-12-13T08:13:19Z",
+     "price": 2.44,
+     "priceAt": "2026-12-16T00:27:19Z",
      "img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M2a/M2a_226_R_JP_LG.png"
     }
    ]
@@ -8181,8 +8181,8 @@
      "sid": "M2a",
      "img": "https://images.scrydex.com/pokemon/me2pt5-275/large",
      "year": "2025",
-     "price": 22.24,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 21.84,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -8201,8 +8201,8 @@
      "src": "jp",
      "sid": "M2a",
      "year": "2025",
-     "price": 1.36,
-     "priceAt": "2026-12-13T08:13:19Z",
+     "price": 1.3,
+     "priceAt": "2026-12-16T00:27:19Z",
      "img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M2a/M2a_231_R_JP_LG.png"
     }
    ]
@@ -8222,8 +8222,8 @@
      "src": "jp",
      "sid": "M2a",
      "year": "2025",
-     "price": 1.26,
-     "priceAt": "2026-12-13T08:13:19Z",
+     "price": 1.25,
+     "priceAt": "2026-12-16T00:27:19Z",
      "img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M2a/M2a_225_R_JP_LG.png"
     }
    ]
@@ -8245,8 +8245,8 @@
      "img": "https://images.scrydex.com/pokemon/me4-117/large",
      "year": "2026",
      "tdx": "me04-117",
-     "price": 18.57,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 19.55,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -8265,8 +8265,8 @@
      "src": "jp",
      "sid": "M2a",
      "year": "2025",
-     "price": 1.61,
-     "priceAt": "2026-12-13T08:13:19Z",
+     "price": 1.7,
+     "priceAt": "2026-12-16T00:27:19Z",
      "img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M2a/M2a_229_R_JP_LG.png"
     }
    ]
@@ -8286,8 +8286,8 @@
      "src": "jp",
      "sid": "M2a",
      "year": "2025",
-     "price": 1.49,
-     "priceAt": "2026-12-13T08:13:19Z",
+     "price": 1.71,
+     "priceAt": "2026-12-16T00:27:19Z",
      "img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M2a/M2a_227_R_JP_LG.png"
     }
    ]
@@ -8307,8 +8307,8 @@
      "src": "jp",
      "sid": "M6",
      "year": "2026",
-     "price": 8.05,
-     "priceAt": "2026-12-13T08:13:19Z",
+     "price": 7.81,
+     "priceAt": "2026-12-16T00:27:19Z",
      "img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M6/M6_107_R_JP_LG.png"
     }
    ]
@@ -8329,8 +8329,8 @@
      "sid": "SV8",
      "img": "https://assets.tcgdex.net/ja/SV/SV8/116/high.webp",
      "year": "2024",
-     "price": 2.08,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 2.13,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -8350,8 +8350,8 @@
      "sid": "S12a",
      "img": "https://assets.tcgdex.net/ja/S/S12a/190/high.webp",
      "year": "2022",
-     "price": 11.87,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 10.88,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -8388,7 +8388,7 @@
      "year": "2022",
      "tdx": "swsh10-053",
      "price": 1.28,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -8408,8 +8408,8 @@
      "sid": "S12a",
      "img": "https://assets.tcgdex.net/ja/S/S12a/196/high.webp",
      "year": "2022",
-     "price": 2.61,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 2.59,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -8429,8 +8429,8 @@
      "sid": "S9a",
      "img": "https://assets.tcgdex.net/ja/S/S9a/044/high.webp",
      "year": "2022",
-     "price": 0.48,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 0.5,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -8450,8 +8450,8 @@
      "sid": "SV1a",
      "img": "https://assets.tcgdex.net/ja/SV/SV1a/084/high.webp",
      "year": "2023",
-     "price": 4.88,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 4.42,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -8473,8 +8473,8 @@
      "src": "int",
      "sid": "sv6",
      "tdx": "sv06-201",
-     "price": 2.53,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 2.6,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -8496,8 +8496,8 @@
      "src": "int",
      "sid": "sv1",
      "tdx": "sv01-228",
-     "price": 3.09,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 3.29,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -8519,8 +8519,8 @@
      "src": "jp",
      "sid": "M2",
      "tdx": null,
-     "price": 1.17,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 1.15,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -8543,7 +8543,7 @@
      "sid": "SV11B",
      "tdx": null,
      "price": 0.77,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -8566,7 +8566,7 @@
      "sid": "SV11B",
      "tdx": null,
      "price": 0.71,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -8589,7 +8589,7 @@
      "sid": "SV11W",
      "tdx": null,
      "price": 0.68,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -8612,7 +8612,7 @@
      "sid": "SV11W",
      "tdx": null,
      "price": 0.93,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -8634,8 +8634,8 @@
      "src": "jp",
      "sid": "SV11B",
      "tdx": null,
-     "price": 0.8,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 0.9,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -8657,8 +8657,8 @@
      "src": "int",
      "sid": "me4",
      "tdx": "me04-102",
-     "price": 1.23,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 1.3,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -8679,8 +8679,8 @@
      "src": "jp",
      "sid": "M2",
      "tdx": null,
-     "price": 1.31,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 1.26,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -8701,8 +8701,8 @@
      "src": "jp",
      "sid": "M5",
      "tdx": null,
-     "price": 3.97,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 4.0,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -8723,8 +8723,8 @@
      "img": "https://assets.tcgdex.net/ja/M/M4/086/high.webp",
      "year": "2026",
      "tdx": null,
-     "price": 2.98,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 3.19,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -8745,8 +8745,8 @@
      "img": "https://assets.tcgdex.net/ja/M/M4/087/high.webp",
      "year": "2026",
      "tdx": null,
-     "price": 2.39,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 2.66,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -8767,8 +8767,8 @@
      "img": "https://images.scrydex.com/pokemon/me55-148/large",
      "year": "2026",
      "tdx": null,
-     "price": 5.18,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 5.21,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   },
@@ -8789,8 +8789,8 @@
      "img": "https://assets.tcgdex.net/ja/S/S12a/174/high.webp",
      "year": "2022",
      "tdx": null,
-     "price": 2.86,
-     "priceAt": "2026-12-13T08:13:19Z"
+     "price": 2.89,
+     "priceAt": "2026-12-16T00:27:19Z"
     }
    ]
   }
